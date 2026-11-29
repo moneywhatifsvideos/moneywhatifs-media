@@ -1,0 +1,523 @@
+{
+ "slug": "TheMoneyWhatIfs_G30_lisa_penalty_20",
+ "title": "The Lifetime ISA Penalty Was Cut. Probably Not for You 🏠",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Source: HMRC, Lifetime ISA withdrawal charge (from 29 Oct 2026); MoneySavingExpert, Budget 2026. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "LISA PENALTY CUT?",
+    "size": 96
+   },
+   {
+    "text": "NOT FOR YOU",
+    "c": "red",
+    "size": 120
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "The Budget cut the Lifetime ISA penalty to twenty percent. But probably not for you."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "LIFETIME ISA PENALTY",
+     "x": 540,
+     "y": 380,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 170,
+     "at": 0,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 20,
+     "to": 20,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 900,
+     "s": 2.2,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ],
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A Lifetime ISA adds a twenty-five percent bonus. Save four thousand pounds a year, and you get one thousand on top."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "lifetime isa · 25% bonus",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 470,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 4000,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 680,
+     "size": 130,
+     "at": [
+      1,
+      1.2
+     ],
+     "prefix": "+£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1000,
+     "dur": 1.2
+    },
+    {
+     "k": "coins",
+     "at": [
+      1,
+      1.4
+     ],
+     "n": 14,
+     "dur": 2.4,
+     "y0": 780,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Use it for a first home up to the price cap, or after sixty, and there's no charge."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 260,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "house",
+       "label": "first home",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": 1.6
+       }
+      },
+      {
+       "icon": "clock",
+       "label": "age 60+",
+       "at": [
+        0,
+        2.2
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": 3.2
+       }
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Take it out for anything else, and you pay a twenty-five percent charge. That's the rule for most people."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "any other withdrawal",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 180,
+     "at": 0.6,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 25,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 860,
+     "s": 2.0,
+     "pop": true,
+     "at": 0.4
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1220,
+     "s": 0.6,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And it's twenty-five percent of the total. Put in a hundred pounds, get a twenty-five pound bonus, and you get back ninety-three pounds seventy-five."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£100 + £25 BONUS = £125",
+       "size": 54
+      },
+      {
+       "text": "-25% = £93.75",
+       "size": 62,
+       "c": "red"
+      }
+     ],
+     "y": 520,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "at": [
+      1,
+      1.0
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 125,
+     "to": 93.75,
+     "dur": 1.8,
+     "c": "red"
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So you lose the bonus, and six pounds twenty-five of your own money."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "your own money lost",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 6.25,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1180,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The new twenty percent charge only applies if you buy a first home over the four hundred and fifty thousand pound price cap. It's a narrow change."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "ONLY OVER",
+     "x": 540,
+     "y": 380,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "£450,000",
+     "x": 540,
+     "y": 500,
+     "size": 120,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 820,
+     "s": 2.4,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "pill",
+     "text": "from 29 oct 2026",
+     "x": 540,
+     "y": 1060,
+     "at": [
+      0,
+      4.0
+     ],
+     "inv": true,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "There, twenty percent of one hundred and twenty-five is exactly twenty-five. You lose the bonus, not your own money."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "other withdrawals",
+       "value": 93.75,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "red"
+      },
+      {
+       "label": "home over cap",
+       "value": 100,
+       "at": [
+        0,
+        2.5
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "green"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 240,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "back from £125",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Every other early withdrawal still costs twenty-five percent. And a new First Time Buyer ISA is due in April twenty twenty-nine."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "still 25% for everything else",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "pill",
+     "text": "first time buyer isa · april 2029",
+     "x": 540,
+     "y": 520,
+     "at": [
+      1,
+      0.5
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Do you have a Lifetime ISA? What are you saving it for?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what's your lisa for?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

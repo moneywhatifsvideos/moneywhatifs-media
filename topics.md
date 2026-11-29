@@ -48,3 +48,22 @@
 | G21 | Premium Bonds at 70 (56% chance of no prize with £1,000) | Trending | 29 Nov |
 | D07 | Years of minimum wage to buy a home, by region 2000–2025 | data: bar race | 29 Nov |
 | G22 | £1,000 pay rise with a Plan 2 student loan (keep £630) | What If | 29 Nov |
+
+## Week of 30 Nov – 6 Dec 2026 (made 29 Nov 2026)
+| # | Topic | Type | Posted |
+|---|---|---|---|
+| D08 | Gas x6.8, electricity x5.8 vs prices x3.0 since 1988 (CPI indices, line race) | data: line race | 30 Nov |
+| G26 | Energy cap +£443 to £2,166 (cap = price per unit; £100 payment covers 23%) | Trending | 30 Nov |
+| G23 | Mortgage rates hit 7% (+£358 a month on £200k vs 4%) | What If | 1 Dec |
+| G27 | Inflation 3.6%, food 0.9%, motor fuel +33.2% (diesel record 200.04p) | Trending | 1 Dec |
+| D12 | Petrol and diesel 2003–2026 (55-litre diesel tank £42 to £108) | data: line race | 1 Dec |
+| G28 | £10 Christmas Bonus since 1972 (worth £189 with prices; 53p in 1972 money) | Trending | 2 Dec |
+| D10 | Council tax Band D 1993–2026 (£568 to £2,392 vs £1,255 with CPI) | data: line race | 2 Dec |
+| D09 | Unemployment 1975–2026 (11.9% 1984, 3.6% 2022, 4.6% now) | data: line race | 3 Dec |
+| G24 | 40-year vs 25-year mortgage (−£196 a month, +£127k interest) | What If | 3 Dec |
+| G29 | £647 Christmas at every salary (11.7 days of work on £15k, 1.8 on £150k) | Trending · Money mindset | 3 Dec |
+| D11 | Price of a pint 1987–2025 (81p to 380p) | data: line race | 4 Dec |
+| G30 | Lifetime ISA penalty cut to 20% only above the £450k cap (25% still costs £6.25 of £100) | Trending | 5 Dec |
+| D13 | Bank Rate since 1975 (17% 1979, 0.1% 2020, 4% now) | data: line race | 5 Dec |
+| G25 | House prices fall 10% (10% deposit wiped out; FTB needs £2,726 less) | What If | 5 Dec |
+| G31 | Look rich or be rich (£350/mo car finance vs invested: £143,862 after 20y) | Trending · Money mindset | 6 Dec |

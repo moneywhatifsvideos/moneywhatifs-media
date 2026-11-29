@@ -1,0 +1,259 @@
+{
+ "slug": "TheMoneyWhatIfs_D11_price_of_a_pint",
+ "kind": "data",
+ "light": true,
+ "footnote_y": 1640,
+ "title": "A Pint Cost 81p in 1987. By 2025? 🍺",
+ "banner": {
+  "text": "How Much Has a Pint Gone Up Since 1987?",
+  "highlight": "a Pint"
+ },
+ "footnote": "ONS avg price, draught bitter per pint (CZMT): Feb 87, July 87-24, Dec 24, Jan 25.",
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "A PINT OF BITTER",
+    "color": "white"
+   },
+   {
+    "text": "81p",
+    "color": "grey",
+    "size": 120
+   },
+   {
+    "text": "TO £3.80",
+    "color": "yellow",
+    "size": 140
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "line_race2",
+   "x0": 1987.0,
+   "x1": 2025.1,
+   "spy": 1.2,
+   "lead": 0.5,
+   "tail": 17.8,
+   "ymin": 0,
+   "ymax": 500,
+   "yticks": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "prefix": "",
+   "suffix": "p",
+   "xstep": 5,
+   "series": [
+    {
+     "name": "Pint",
+     "xs": [
+      1987.125,
+      1987.542,
+      1988.542,
+      1989.542,
+      1990.542,
+      1991.542,
+      1992.542,
+      1993.542,
+      1994.542,
+      1995.542,
+      1996.542,
+      1997.542,
+      1998.542,
+      1999.542,
+      2000.542,
+      2001.542,
+      2002.542,
+      2003.542,
+      2004.542,
+      2005.542,
+      2006.542,
+      2007.542,
+      2008.542,
+      2009.542,
+      2010.542,
+      2011.542,
+      2012.542,
+      2013.542,
+      2014.542,
+      2015.542,
+      2016.542,
+      2017.542,
+      2018.542,
+      2019.542,
+      2020.542,
+      2021.542,
+      2022.542,
+      2023.542,
+      2024.542,
+      2024.958,
+      2025.042
+     ],
+     "ys": [
+      81,
+      82,
+      88,
+      96,
+      110,
+      126,
+      131,
+      137,
+      142,
+      148,
+      156,
+      165,
+      170,
+      174,
+      178,
+      182,
+      181,
+      195,
+      203,
+      213,
+      221,
+      232,
+      241,
+      249,
+      258,
+      270,
+      281,
+      287,
+      294,
+      297,
+      300,
+      306,
+      307,
+      309,
+      319,
+      322,
+      352,
+      382,
+      392,
+      394,
+      380
+     ],
+     "color": [
+      240,
+      160,
+      20
+     ],
+     "decimals": 0
+    }
+   ],
+   "events": [
+    {
+     "x": 1990.542,
+     "y": 110,
+     "text": "£1 A PINT",
+     "sub": "First hit 100p in Dec 1989",
+     "dur": 3.0
+    },
+    {
+     "x": 2016.542,
+     "y": 300,
+     "text": "£3 A PINT",
+     "sub": "July 2016",
+     "dur": 3.0
+    },
+    {
+     "x": 2024.958,
+     "y": 394,
+     "text": "394p PEAK",
+     "sub": "December 2024",
+     "dur": 3.0
+    }
+   ],
+   "after": [
+    {
+     "at": 46.32,
+     "y": 640,
+     "items": [
+      {
+       "text": "A PINT SINCE 1987",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "x4.7",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "81p TO 380p",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 50.52,
+     "y": 640,
+     "items": [
+      {
+       "text": "THE PEAK",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "394p",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "DECEMBER 2024",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 54.72,
+     "y": 640,
+     "items": [
+      {
+       "text": "LATEST ONS FIGURE",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "380p",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "JANUARY 2025",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 58.92,
+     "y": 640,
+     "items": [
+      {
+       "text": "WHAT DOES A PINT",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "COST NEAR YOU?",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "COMMENT YOUR AREA",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

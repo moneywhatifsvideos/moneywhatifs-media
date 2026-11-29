@@ -1,0 +1,529 @@
+{
+ "slug": "TheMoneyWhatIfs_G29_christmas_every_salary",
+ "title": "Your £647 Christmas at Every Salary 🎄💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "£647: IPA Christmas Consumer 2026. Take-home after 2026/27 income tax and employee NI (England), 260 working days a year.",
+ "thumbnail": {
+  "scene": 2,
+  "lines": [
+   {
+    "text": "£647 CHRISTMAS",
+    "size": 100
+   },
+   {
+    "text": "11.7 DAYS OF WORK?",
+    "c": "gold",
+    "size": 96
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "The average Brit plans to spend six hundred and forty-seven pounds on Christmas. But it's not the same Christmas for everyone."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 430,
+     "size": 170,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 647,
+     "to": 647,
+     "dur": 0,
+     "c": "gold",
+     "label": "average christmas plan"
+    },
+    {
+     "k": "text",
+     "text": "AT EVERY SALARY",
+     "x": 540,
+     "y": 620,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1150,
+     "s": 0.7,
+     "hero": 2,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Let's turn it into days of work, after income tax and National Insurance. Because your time is what you really pay with."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "clock",
+       "label": "days of work",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "after tax",
+       "at": [
+        0,
+        2.6
+       ],
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "after ni",
+       "at": [
+        0,
+        3.6
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "line",
+     "y": 1000,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.9,
+     "pose": "point",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On fifteen thousand pounds a year, Christmas costs eleven point seven days of work. More than two working weeks."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "salary £15,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.6,
+     "prefix": "",
+     "suffix": " days",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 11.7,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 3,
+     "cols": 5,
+     "fill": [
+      [
+       0.8,
+       12,
+       2.4
+      ]
+     ],
+     "y": 880,
+     "cell": 90,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On twenty-five thousand, it's seven point eight days. Still more than a week and a half."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "salary £25,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": " days",
+     "dec": 1,
+     "maxw": 900,
+     "from": 11.7,
+     "to": 7.8,
+     "dur": 1.4
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1150,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    },
+    {
+     "k": "line",
+     "y": 1170,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On forty thousand, five point two days. A full working week."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "salary £40,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": " days",
+     "dec": 1,
+     "maxw": 900,
+     "from": 7.8,
+     "to": 5.2,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "pill",
+     "text": "a full working week",
+     "x": 540,
+     "y": 1040,
+     "at": [
+      0,
+      2.4
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On sixty thousand, three point seven days. On a hundred thousand, two and a half. The gap opens up fast."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "£60k",
+       "value": 3.7,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": " days",
+       "dec": 1,
+       "c": "white"
+      },
+      {
+       "label": "£100k",
+       "value": 2.5,
+       "at": [
+        1,
+        0.2
+       ],
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": " days",
+       "dec": 1,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "days of work for £647",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And on a hundred and fifty thousand? One point eight days. Not even two."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "salary £150,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": [
+      0,
+      2.4
+     ],
+     "prefix": "",
+     "suffix": " days",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 1.8,
+     "dur": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1180,
+     "s": 1.1,
+     "pose": "stand",
+     "at": 0,
+     "hat": "crown",
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     2.4
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Same presents. Same turkey. But on the lowest salary, you work six times as long for it.",
+    "It's not that one family is better with money. The price just lands differently."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAME CHRISTMAS",
+     "x": 540,
+     "y": 380,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 300,
+     "y": 1150,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "dim"
+    },
+    {
+     "k": "fig",
+     "x": 780,
+     "y": 1150,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "hat": "crown"
+    },
+    {
+     "k": "divider",
+     "x": 540,
+     "y0": 420,
+     "y1": 1260,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "6× THE WORK",
+     "x": 540,
+     "y": 560,
+     "size": 90,
+     "at": [
+      0,
+      3.0
+     ],
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Christmas isn't cheap or expensive. It's priced in your hours.",
+    "So before you spend, ask how many days it's worth to you."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "PRICED IN",
+     "x": 540,
+     "y": 400,
+     "size": 96,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "YOUR HOURS",
+     "x": 540,
+     "y": 520,
+     "size": 110,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "How many days of work is your Christmas?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how many days is yours?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

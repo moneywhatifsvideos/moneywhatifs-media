@@ -1,0 +1,550 @@
+{
+ "slug": "TheMoneyWhatIfs_G27_inflation_fuel_not_food",
+ "title": "Inflation Is 3.6%. Food Isn't the Reason ⛽",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Sources: ONS CPI, Oct 2026; DESNZ weekly road fuel prices; Bank of England MPR, Nov 2026; ONS labour market, Nov 2026.",
+ "thumbnail": {
+  "scene": 3,
+  "lines": [
+   {
+    "text": "INFLATION 3.6%",
+    "size": 100
+   },
+   {
+    "text": "FUEL +33%",
+    "c": "red",
+    "size": 120
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Inflation is three point six percent. But food prices rose less than one percent."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "INFLATION 3.6%",
+     "x": 540,
+     "y": 340,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 620,
+     "size": 150,
+     "at": 0,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0.9,
+     "to": 0.9,
+     "dur": 0,
+     "c": "green",
+     "label": "food prices"
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 900,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's the official figure for October, up from three point five percent.",
+    "So prices overall are rising four times faster than food."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ons cpi · october 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 180,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 3.5,
+     "to": 3.6,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1200,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So who gets the blame? Usually the supermarket. But food and soft drinks rose just zero point nine percent."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 260,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "bag",
+       "label": "food 0.9%",
+       "at": [
+        1,
+        0.5
+       ],
+       "lit": true
+      },
+      {
+       "icon": "cup",
+       "label": "drinks",
+       "at": [
+        1,
+        1.5
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.7,
+     "hero": 2,
+     "at": 0,
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The real culprit is at the pump. Motor fuel is up thirty-three point two percent in a year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "motor fuel · year to october",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      1.6
+     ],
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 33.2,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 540,
+     "y": 860,
+     "s": 2.4,
+     "pop": true,
+     "at": 0.4
+    },
+    {
+     "k": "line",
+     "y": 1080,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Diesel hit a record two hundred point zero four pence a litre in October. The highest weekly average since the records began in two thousand and three."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "diesel · week of 12 oct 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "p",
+     "dec": 2,
+     "maxw": 900,
+     "from": 150,
+     "to": 200.04,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "curve",
+     "ys": [
+      142.15,
+      186.75,
+      200.04
+     ],
+     "at": 0.6,
+     "dur": 2.4,
+     "box": [
+      200,
+      700,
+      880,
+      1150
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "mar"
+      ],
+      [
+       0.5,
+       "apr"
+      ],
+      [
+       1,
+       "oct"
+      ]
+     ],
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At the mid-November price of one hundred and ninety-six point seven seven pence, a fifty-five litre tank of diesel costs one hundred and eight pounds twenty-two."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "55 litres at 196.77p · w/c 16 nov",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 108.22,
+     "dur": 1.6
+    },
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 380,
+     "y": 860,
+     "s": 1.8,
+     "pop": true,
+     "at": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "pound",
+     "x": 700,
+     "y": 860,
+     "s": 1.8,
+     "pop": true,
+     "at": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.9,
+     "pose": "shrug",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And fuel doesn't stay at the pump. It moves lorries and deliveries, and ends up in prices everywhere.",
+    "That's why it matters, even if you don't drive."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 260,
+     "y": 640,
+     "s": 1.6,
+     "pop": true,
+     "at": 0.3
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 640,
+     "s": 1.6,
+     "pop": true,
+     "at": [
+      0,
+      2.0
+     ]
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 820,
+     "y": 640,
+     "s": 1.6,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ]
+    },
+    {
+     "k": "line",
+     "y": 820,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "KNOCK-ON PRICES",
+     "x": 540,
+     "y": 1000,
+     "size": 80,
+     "at": [
+      0,
+      3.5
+     ],
+     "c": "gold"
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The Bank of England expects inflation to reach around five percent by the middle of next year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "bank of england forecast · q2 2027",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.6,
+     "prefix": "~",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 3.6,
+     "to": 5,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Meanwhile, regular pay is growing three point five percent. Already a step behind prices."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "pay",
+       "value": 3.5,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "%",
+       "dec": 1,
+       "c": "white"
+      },
+      {
+       "label": "prices",
+       "value": 3.6,
+       "at": [
+        0,
+        2.0
+       ],
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "%",
+       "dec": 1,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "pay vs prices",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's gone up the most for you this year: fuel, food, or something else?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "fuel, food or other?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

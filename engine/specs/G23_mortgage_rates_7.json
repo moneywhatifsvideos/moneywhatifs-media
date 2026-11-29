@@ -1,0 +1,561 @@
+{
+ "slug": "TheMoneyWhatIfs_G23_mortgage_rates_7",
+ "title": "What If Mortgage Rates Hit 7%? 🏠📈",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Illustration: £200,000 repayment mortgage over 25 years, rate fixed for the whole term. Bank Rate: Bank of England. Avg 2-year fix: Rightmove, Nov 2026. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "7% MORTGAGE?",
+    "size": 110
+   },
+   {
+    "text": "+£358 A MONTH",
+    "c": "gold",
+    "size": 100
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "At seven percent, the same mortgage costs three hundred and fifty-eight pounds more a month than at four percent."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "7% MORTGAGE",
+     "x": 540,
+     "y": 380,
+     "size": 90,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 120,
+     "at": 0,
+     "prefix": "+£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 358,
+     "to": 358,
+     "dur": 0,
+     "c": "white"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 900,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In November, the Bank of England raised Bank Rate to four percent. The next decision is on the seventeenth of December."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "bank of england · 5 nov 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 3.75,
+     "to": 4.0,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 540,
+     "y": 830,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "next decision: 17 dec",
+     "x": 540,
+     "y": 1060,
+     "at": [
+      1,
+      0.3
+     ],
+     "inv": true,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Take a two hundred thousand pound repayment mortgage, paid back over twenty-five years."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£200,000 MORTGAGE",
+       "size": 62,
+       "c": "gold"
+      },
+      {
+       "text": "25 YEARS · REPAYMENT",
+       "size": 52
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1180,
+     "s": 0.75,
+     "hero": 1,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1200,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At four percent, you'd pay one thousand and fifty-six pounds a month."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "monthly payment at 4%",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1056,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 820,
+     "s": 1.8,
+     "pop": true,
+     "at": 1.2
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1150,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average two-year fix is already about five and a half percent. That's one thousand two hundred and twenty-eight pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "avg 2-year fix · rightmove, nov 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 470,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 4.0,
+     "to": 5.5,
+     "dur": 1.2,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 720,
+     "size": 130,
+     "at": [
+      1,
+      0.2
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 1056,
+     "to": 1228,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 860,
+     "y": 720,
+     "s": 1.2,
+     "pop": true,
+     "at": [
+      1,
+      0.4
+     ],
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1200,
+     "s": 0.9,
+     "pose": "shrug",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Now push it to seven percent. One thousand four hundred and fourteen pounds a month."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "at 4%",
+       "value": 1056,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "at 5.5%",
+       "value": 1228,
+       "at": 0.8,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0
+      },
+      {
+       "label": "at 7%",
+       "value": 1414,
+       "at": [
+        1,
+        0.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 200,
+     "gap": 80,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "monthly payment",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Over twenty-five years, that's about two hundred and twenty-four thousand pounds of interest. More than you borrowed."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "interest at 7% · 25 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 224000,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "more than the £200,000 loan",
+     "x": 540,
+     "y": 660,
+     "at": [
+      0,
+      3.5
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "coins",
+     "at": 0.8,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 760,
+     "y1": 1180
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Most people don't feel a rate rise straight away. They feel it when their fix ends, all at once.",
+    "Your monthly payment can jump by hundreds of pounds overnight."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "clock",
+       "label": "fix ends",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "chart",
+       "label": "new rate",
+       "at": [
+        0,
+        2.5
+       ],
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "bigger bill",
+       "at": [
+        1,
+        0.5
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         1,
+         1.5
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "shrug",
+     "at": 1,
+     "ring": true
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So check when your deal ends. Many lenders let you lock in a new deal months before the old one runs out.",
+    "Shop around early, and compare the fees too."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "CHECK YOUR END DATE",
+     "x": 540,
+     "y": 380,
+     "size": 76,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "When does your fix end, and what rate are you on now?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "when does your fix end?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

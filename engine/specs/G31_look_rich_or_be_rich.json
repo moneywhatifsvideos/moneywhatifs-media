@@ -1,0 +1,556 @@
+{
+ "slug": "TheMoneyWhatIfs_G31_look_rich_or_be_rich",
+ "title": "Look Rich or Be Rich? Same Pay, Two Neighbours 🚗💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Illustration: £350 a month for 10 and 20 years, 5% a year growth, monthly compounding; ignores fees, tax and car running and repair costs. Not financial advice.",
+ "thumbnail": {
+  "scene": 6,
+  "lines": [
+   {
+    "text": "LOOK RICH",
+    "size": 110
+   },
+   {
+    "text": "OR £143,862?",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Two neighbours. Same pay. One looks rich. The other is getting rich."
+   ],
+   "els": [
+    {
+     "k": "divider",
+     "x": 540,
+     "y0": 420,
+     "y1": 1260,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "looks rich",
+     "x": 300,
+     "y": 420,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "caps",
+     "text": "gets rich",
+     "x": 780,
+     "y": 420,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 300,
+     "y": 1050,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 780,
+     "y": 1050,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "text",
+     "text": "SAME PAY",
+     "x": 540,
+     "y": 1250,
+     "size": 60,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     300,
+     60
+    ],
+    [
+     780,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Neighbour one drives a new car on finance. Three hundred and fifty pounds a month. It looks great on the drive."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 540,
+     "y": 520,
+     "s": 2.6,
+     "pop": true,
+     "at": 0.3
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 820,
+     "size": 130,
+     "at": [
+      0,
+      3.2
+     ],
+     "prefix": "£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 350,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 300,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "point",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Every few years, a new deal. New car, new payment. The payment never really ends."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "car",
+       "label": "new car",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "new deal",
+       "at": [
+        1,
+        0.2
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "never ends",
+       "at": [
+        1,
+        1.4
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         1,
+         2.2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "line",
+     "y": 1000,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Neighbour two keeps their old car, already paid off, and invests the same three hundred and fifty pounds a month.",
+    "Not exciting. But it works quietly in the background."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 300,
+     "y": 560,
+     "s": 1.8,
+     "pop": true,
+     "at": 0,
+     "c": "mid"
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 780,
+     "y": 560,
+     "s": 1.8,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "invests £350 a month",
+     "x": 540,
+     "y": 820,
+     "at": [
+      0,
+      4.0
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 780,
+     "y": 1220,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "gold",
+     "ring": true
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "After ten years, neighbour one has paid forty-two thousand pounds in car payments.",
+    "And at the end of a finance deal, they might hand the car back and own nothing."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "car payments · 10 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.6,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 42000,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.6,
+       10,
+       2.6
+      ]
+     ],
+     "y": 880,
+     "cell": 100,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Neighbour two has put in the same forty-two thousand. At five percent a year, it's grown to fifty-four thousand, three hundred and forty-nine."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "invested · 10 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 54349,
+     "dur": 1.8
+    },
+    {
+     "k": "curve",
+     "ys": [
+      0,
+      4298,
+      8815,
+      13564,
+      18555,
+      23802,
+      29317,
+      35115,
+      41209,
+      47615,
+      54349
+     ],
+     "at": 0.4,
+     "dur": 4.5,
+     "box": [
+      160,
+      700,
+      920,
+      1160
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "year 0"
+      ],
+      [
+       1,
+       "year 10"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Keep going for twenty years, and it's one hundred and forty-three thousand, eight hundred and sixty-two pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "invested · 20 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 54349,
+     "to": 143862,
+     "dur": 2.0
+    },
+    {
+     "k": "coins",
+     "at": 0.8,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 720,
+     "y1": 1180
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     2.0
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "From the outside, neighbour one looks richer. Shiny car. But that money is gone.",
+    "And neighbour two still has a car that gets them to work."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "spent on cars",
+       "value": 84000,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      },
+      {
+       "label": "still yours",
+       "value": 143862,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "after 20 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Rich isn't what you drive. It's what you keep."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "RICH IS WHAT",
+     "x": 540,
+     "y": 440,
+     "size": 96,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "YOU KEEP",
+     "x": 540,
+     "y": 570,
+     "size": 120,
+     "at": [
+      0,
+      1.6
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1150,
+     "s": 1.1,
+     "pose": "stand",
+     "at": 0,
+     "hat": "crown",
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's one thing you've bought just to look the part?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "be honest",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

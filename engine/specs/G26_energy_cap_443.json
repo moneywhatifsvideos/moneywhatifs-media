@@ -1,0 +1,529 @@
+{
+ "slug": "TheMoneyWhatIfs_G26_energy_cap_443",
+ "title": "Your Energy Bill Is Going Up £443 a Year ⚡🔥",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Source: Ofgem price cap, Jan–Mar 2027 (typical dual fuel, direct debit, GB). £100 payment: Budget 2026, council tax bands A–D.",
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   {
+    "text": "ENERGY BILLS",
+    "size": 100
+   },
+   {
+    "text": "+£443 A YEAR",
+    "c": "gold",
+    "size": 120
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "From January, the typical energy bill goes up by four hundred and forty-three pounds a year, for a home paying by direct debit."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "ENERGY BILLS",
+     "x": 540,
+     "y": 380,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 140,
+     "at": 0,
+     "prefix": "+£",
+     "suffix": "/yr",
+     "dec": 0,
+     "maxw": 900,
+     "from": 443,
+     "to": 443,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 900,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "from 1 january",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      0,
+      2.5
+     ],
+     "inv": true,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Ofgem's new price cap is two thousand one hundred and sixty-six pounds, up from one thousand seven hundred and twenty-three."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "oct-dec",
+       "value": 1723,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "jan-mar",
+       "value": 2166,
+       "at": [
+        0,
+        3.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "typical yearly bill",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's a rise of twenty-six percent. About thirty-seven pounds a month, or one pound twenty-one a day."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 420,
+     "size": 150,
+     "at": 0.2,
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 26,
+     "dur": 1.0,
+     "c": "red"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 660,
+     "size": 100,
+     "at": [
+      0,
+      2.4
+     ],
+     "prefix": "£",
+     "suffix": "/month",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 37,
+     "dur": 1.0,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 820,
+     "size": 100,
+     "at": [
+      0,
+      4.0
+     ],
+     "prefix": "£",
+     "suffix": "/day",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 1.21,
+     "dur": 1.0
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Gas is hit hardest. The unit price jumps from seven point nine seven pence to ten point nine six."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "gas · per kwh",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "",
+     "suffix": "p",
+     "dec": 2,
+     "maxw": 900,
+     "from": 7.97,
+     "to": 10.96,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 540,
+     "y": 850,
+     "s": 2.0,
+     "pop": true,
+     "at": [
+      0,
+      2.6
+     ],
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Electricity goes from twenty-six point three two pence to thirty-two point six nine."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "electricity · per kwh",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      2.0
+     ],
+     "prefix": "",
+     "suffix": "p",
+     "dec": 2,
+     "maxw": 900,
+     "from": 26.32,
+     "to": 32.69,
+     "dur": 1.6,
+     "c": "gold"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1150,
+     "s": 0.7,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Here's what most people get wrong. The cap limits the price of each unit, not your bill. Use more, and you pay more."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "CAP = PRICE PER UNIT",
+       "size": 60,
+       "c": "gold"
+      },
+      {
+       "text": "NOT YOUR TOTAL BILL",
+       "size": 56
+      }
+     ],
+     "y": 500,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 840,
+     "s": 1.8,
+     "pop": true,
+     "at": [
+      1,
+      0.3
+     ],
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And the new one hundred pound payment for council tax bands A to D? It covers about twenty-three percent of the rise.",
+    "It's paid by your council, not your energy supplier."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "£100 payment · bands a-d",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 23,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       [
+        1,
+        0.5
+       ],
+       2,
+       1.2
+      ]
+     ],
+     "y": 860,
+     "cell": 100,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "of the £443 rise",
+     "x": 540,
+     "y": 1130,
+     "at": [
+      1,
+      1.5
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "One easy check: suppliers often charge less if you pay by direct debit, rather than when the bill arrives. It's worth checking how you pay."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "card",
+       "label": "direct debit",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         3.0
+        ]
+       }
+      },
+      {
+       "icon": "phone",
+       "label": "pay on bill",
+       "at": [
+        0,
+        3.8
+       ],
+       "lit": false
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    },
+    {
+     "k": "line",
+     "y": 1260,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's one thing you'll cut back on this winter to cover it?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what will you cut?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

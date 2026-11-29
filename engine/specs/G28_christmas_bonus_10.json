@@ -1,0 +1,533 @@
+{
+ "slug": "TheMoneyWhatIfs_G28_christmas_bonus_10",
+ "title": "The £10 Christmas Bonus Hasn't Changed Since 1972 🎄",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Christmas Bonus: gov.uk; House of Commons Library SN/SP/632. Prices: ONS long-run RPI (CDKO), Dec 1972 to Oct 2026.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "£10 SINCE 1972",
+    "size": 100
+   },
+   {
+    "text": "SHOULD BE £189",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Pensioners get a ten pound Christmas bonus. It's been ten pounds since nineteen seventy-two."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "christmas bonus",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 470,
+     "size": 170,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 10,
+     "to": 10,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "text",
+     "text": "SINCE 1972",
+     "x": 540,
+     "y": 640,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 540,
+     "y": 920,
+     "s": 2.4,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It's paid automatically each December, to people on the state pension and some other benefits. You don't need to claim it."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "automatic",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "bank",
+       "label": "state pension",
+       "at": [
+        0,
+        2.8
+       ],
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "tax-free",
+       "at": [
+        0,
+        4.2
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Back in nineteen seventy-two, ten pounds was real money. A proper Christmas treat."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "1972",
+     "x": 540,
+     "y": 420,
+     "size": 140,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1150,
+     "s": 1.1,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    },
+    {
+     "k": "pill",
+     "text": "£10",
+     "x": 540,
+     "y": 650,
+     "at": 1.0,
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Since then, prices have risen almost nineteen times, on the long-run retail price index.",
+    "That's the Office for National Statistics' long-run measure of prices."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "prices · dec 1972 to oct 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "×",
+     "suffix": "",
+     "dec": 1,
+     "maxw": 900,
+     "from": 1,
+     "to": 18.9,
+     "dur": 2.0,
+     "c": "red"
+    },
+    {
+     "k": "curve",
+     "ys": [
+      88.7,
+      1674.7
+     ],
+     "at": 0.5,
+     "dur": 2.4,
+     "box": [
+      200,
+      720,
+      880,
+      1160
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "1972"
+      ],
+      [
+       1,
+       "2026"
+      ]
+     ],
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "To keep up, the bonus would need to be about one hundred and eighty-nine pounds today."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "£10 in today's money",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 180,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 10,
+     "to": 189,
+     "dur": 1.8
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Instead, it's still ten pounds. In nineteen seventy-two money, that's worth about fifty-three pence.",
+    "Same note. A fraction of the Christmas."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "STILL £10",
+     "x": 540,
+     "y": 400,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 620,
+     "size": 160,
+     "at": [
+      1,
+      0.2
+     ],
+     "prefix": "",
+     "suffix": "p",
+     "dec": 0,
+     "maxw": 900,
+     "from": 1000,
+     "to": 53,
+     "dur": 1.8,
+     "c": "red",
+     "label": "in 1972 money"
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 540,
+     "y": 930,
+     "s": 1.4,
+     "pop": true,
+     "at": [
+      1,
+      1.0
+     ],
+     "c": "mid"
+    }
+   ],
+   "twist": true,
+   "dings": [
+    [
+     1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So the real value of the bonus has fallen by about ninety-five percent."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "worth today",
+       "value": 189,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      },
+      {
+       "label": "paid",
+       "value": 10,
+       "at": [
+        0,
+        1.6
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "-95% in real terms",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's what inflation does to any number nobody updates. Nobody cut it. It just never went up.",
+    "Even three percent inflation a year halves a fixed amount in about twenty-three years."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "NOT UPDATED",
+       "size": 64,
+       "c": "gold"
+      },
+      {
+       "text": "= QUIETLY SHRINKING",
+       "size": 56
+      }
+     ],
+     "y": 520,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.4,
+       9,
+       2.4
+      ]
+     ],
+     "y": 900,
+     "cell": 90,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Your savings rate, your pay, your pension. If it doesn't rise every year, it's shrinking."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "bank",
+       "label": "savings",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         3.0
+        ]
+       }
+      },
+      {
+       "icon": "card",
+       "label": "pay",
+       "at": [
+        0,
+        1.2
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "pension",
+       "at": [
+        0,
+        2.2
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's something that cost ten pounds when you were young? Tell me below."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what did £10 buy you?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

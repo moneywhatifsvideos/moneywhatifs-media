@@ -1,0 +1,505 @@
+{
+ "slug": "TheMoneyWhatIfs_G24_forty_year_mortgage",
+ "title": "What If You Took a 40-Year Mortgage? 🏠⏳",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Illustration: £200,000 repayment mortgage at 5.5% for the whole term, 25 vs 40 years. Interest rounded. Not financial advice.",
+ "thumbnail": {
+  "scene": 6,
+  "lines": [
+   {
+    "text": "40-YEAR MORTGAGE",
+    "size": 96
+   },
+   {
+    "text": "+£127,000 INTEREST",
+    "c": "gold",
+    "size": 92
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "A forty-year mortgage cuts your payment by a hundred and ninety-six pounds a month. Here's the catch."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "40-YEAR MORTGAGE",
+     "x": 540,
+     "y": 380,
+     "size": 86,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 130,
+     "at": 0,
+     "prefix": "-£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 196,
+     "to": 196,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 900,
+     "s": 2.6,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "pill",
+     "text": "the catch?",
+     "x": 540,
+     "y": 1180,
+     "at": [
+      0,
+      3.5
+     ],
+     "inv": true,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Same house. Same two hundred thousand pound loan. Same rate, five and a half percent. Only the length changes."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "house",
+       "label": "same house",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "£200,000",
+       "at": [
+        0,
+        1.6
+       ],
+       "lit": true
+      },
+      {
+       "icon": "chart",
+       "label": "5.5%",
+       "at": [
+        0,
+        3.2
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.75,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Over twenty-five years, you pay one thousand two hundred and twenty-eight pounds a month."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "25-year term",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1228,
+     "dur": 1.4
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1150,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    },
+    {
+     "k": "line",
+     "y": 1170,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Stretch it to forty years, and it drops to one thousand and thirty-two. On paper, it looks like a great deal."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "40-year term",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 1228,
+     "to": 1032,
+     "dur": 1.6,
+     "c": "green"
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 850,
+     "s": 2.2,
+     "pop": true,
+     "at": 0.8
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1200,
+     "s": 0.8,
+     "pose": "point",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That feels like a pay rise. A hundred and ninety-six pounds back, every single month."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "+£196 A MONTH",
+     "x": 540,
+     "y": 400,
+     "size": 100,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "coins",
+     "at": 0.4,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 560,
+     "y1": 1150
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But look at the total interest. Twenty-five years, a hundred and sixty-eight thousand. Forty years, two hundred and ninety-five thousand."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "25 years",
+       "value": 168000,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white",
+       "sub": "approx"
+      },
+      {
+       "label": "40 years",
+       "value": 295000,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red",
+       "sub": "approx"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "total interest paid",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's a hundred and twenty-seven thousand pounds more, for exactly the same house."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "extra interest",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 127000,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 860,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.2,
+     "c": "mid"
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And after twenty-five years on the long deal, you'd still owe a hundred and twenty-six thousand pounds. That's more than half the loan."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 4,
+     "cols": 10,
+     "fill": [
+      [
+       0.2,
+       25,
+       2.5
+      ]
+     ],
+     "y": 640,
+     "cell": 70,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "years paid"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1040,
+     "size": 120,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 126000,
+     "dur": 1.4,
+     "c": "red",
+     "label": "still owed"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A longer term can help you get on the ladder. Just plan to overpay, or shorten it, when you can.",
+    "Even five years shorter saves about forty-four thousand pounds of interest."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SHORTEN IT LATER",
+     "x": 540,
+     "y": 380,
+     "size": 80,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.3,
+      "dur": 4.2
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would you take a forty-year mortgage to get the home you want? And why?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "25 or 40 years?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

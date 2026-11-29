@@ -1,0 +1,516 @@
+{
+ "slug": "TheMoneyWhatIfs_G25_house_prices_fall_10",
+ "title": "What If UK House Prices Fell 10%? 🏠📉",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Avg price: HM Land Registry UK HPI, Sep 2026. Illustration: 10% deposit, 25-year repayment mortgage at 5.5%. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "PRICES FALL 10%",
+    "size": 100
+   },
+   {
+    "text": "DEPOSIT GONE",
+    "c": "red",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "If house prices fell ten percent, a buyer with a ten percent deposit would own nothing."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "HOUSE PRICES -10%",
+     "x": 540,
+     "y": 340,
+     "size": 86,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 620,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 0,
+     "dur": 0,
+     "c": "red",
+     "label": "your share of the home"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 900,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The official house price index already fell half a percent in September. Small, but the direction matters."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "hm land registry · uk hpi",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": -0.5,
+     "dur": 1.2,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "september 2026 · on the month",
+     "x": 540,
+     "y": 700,
+     "at": 1.0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1200,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average UK home now costs two hundred and seventy-two thousand, six hundred and forty-two pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "average uk house price",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 272642,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 820,
+     "s": 2.4,
+     "pop": true,
+     "at": 0.6
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Put down ten percent, that's twenty-seven thousand two hundred and sixty-four pounds, and borrow the rest."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£27,264 DEPOSIT",
+       "size": 62,
+       "c": "gold"
+      },
+      {
+       "text": "£245,378 MORTGAGE",
+       "size": 58
+      }
+     ],
+     "y": 500,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.75,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Now prices drop ten percent. Your home is worth two hundred and forty-five thousand, three hundred and seventy-eight.",
+    "That's a fall of twenty-seven thousand two hundred and sixty-four pounds."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "bought for",
+       "value": 272642,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "worth now",
+       "value": 245378,
+       "at": [
+        0,
+        2.5
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "your home",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's exactly what you owe. Your whole deposit, gone.",
+    "Your home is worth what you owe, and not a penny more."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "DEPOSIT",
+     "x": 540,
+     "y": 420,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 600,
+     "size": 150,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 27264,
+     "to": 0,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "cards",
+     "y": 930,
+     "w": 260,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "coin",
+       "label": "£27,264",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": 1.6
+       }
+      }
+     ]
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Even after a year of payments, you'd still owe ninety-eight percent of what it's worth. Lenders call that loan to value."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "loan to value after 1 year",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 90,
+     "to": 98,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.6,
+       10,
+       2.0
+      ]
+     ],
+     "y": 900,
+     "cell": 100,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It's only a paper loss unless you sell. But when your fix ends, a loan that big means fewer deals and higher rates."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "clock",
+       "label": "fix ends",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "cross",
+       "label": "fewer deals",
+       "at": [
+        1,
+        0.3
+       ],
+       "lit": true
+      },
+      {
+       "icon": "arrow_up",
+       "label": "higher rates",
+       "at": [
+        1,
+        1.4
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But for a first-time buyer, the same fall cuts the deposit you need by two thousand seven hundred and twenty-six pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "first-time buyer · 10% deposit",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.6,
+     "prefix": "-£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 2726,
+     "dur": 1.4,
+     "c": "green"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 3.8
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would falling house prices be good news or bad news for you?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "good news or bad?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}
