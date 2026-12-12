@@ -2,7 +2,7 @@
 
 Each idea gives the title, the hook, the twist or reveal, why it should work, and (for data ideas) the source. Production runs mark an idea **USED (date)** when they make it. Keep about 60 open ideas at most. Trending ideas carry a "use by" date; delete them once it has passed.
 
-Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/2026-11-28.md and the "Added 5 Dec" blocks from research/2026-12-05.md (5 Dec: expired and weakest ideas removed to keep about 60 open). Facts come from this week's report (research/2026-11-21.md). Check every figure against the source before scripting.
+Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/2026-11-28.md the "Added 5 Dec" blocks from research/2026-12-05.md and the "Added 12 Dec" blocks from research/2026-12-12.md (5 and 12 Dec: expired and weakest ideas removed to keep about 60 open). Facts come from this week's report (research/2026-11-21.md). Check every figure against the source before scripting.
 
 ## Data video ideas
 
@@ -21,11 +21,6 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
    - Reveal: the median full-time salary is just £40,911.
    - Why: "where do you rank" is the biggest UK money pattern (Damien 831K).
    - Source: ONS ASHE 2026, Table 14 by occupation (XLSX, published 22 Oct 2026).
-5. **How much you need to earn to be in the UK's top 10%, 1%…** (bar ranking of pay by percentile)
-   - Hook: "Top 10% starts lower than you think."
-   - Reveal: the gap between the top 10% and the top 1%.
-   - Why: British Finance with Jack's "Top 10% in the UK" got 56K views.
-   - Source: ONS ASHE 2026 percentile tables (XLSX).
 6. **Minimum wage: £3.60 to £13.21** USED (22 Nov 2026) (line race, 1999–2027)
    - Hook: "Your first job paid __ an hour."
    - Reveal: pay roughly 3.7x, compared with what prices did over the same years.
@@ -50,9 +45,7 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
 ### Added 28 Nov 2026
 11. **The price of a pint, 1987–2026** USED (29 Nov 2026) (line race; D11, ONS series ends Jan 2025) · Hook: "Your dad's pint cost __p." · Reveal: how far the pint outran pay. · Why: sourced then-vs-now (Full Fact shows the unsourced ones go viral and get things wrong). · Source: ONS RPI average price CZMT (pint of bitter, 1987–2022; superseded series, so use the corrected version it links to) plus the ONS Shopping Prices Comparison Tool (2020–now).
 12. **Christmas dinner price race, 2020–2026** (bar race: turkey, sprouts, mince pies, pudding) · Hook: "Christmas dinner just got how much dearer?" · Reveal: the item that rose the most. · Why: seasonal, and everyone has a personal stake. · Source: ONS Shopping Prices Comparison Tool, monthly item prices 2020–now ("download all data"). Use by 24 Dec.
-13. **Where rents rose most, by region, 2005–2025** (bar race) · Hook: "Renting in your area: up how much?" · Reveal: the region where rent outran house prices. · Why: our housing videos are the TikTok winners (G06 888 views; D02 "where do you live" was the best data video). · Source: ONS PIPR historical series (Jan 2005–Feb 2025) plus the current PIPR.
 14. **Council tax since 1993: £__ to £__** USED (29 Nov 2026) (line race, England average Band D; D10) · Hook: "Your council tax has tripled. Did your bins?" · Reveal: the multiple, compared with CPI. · Why: the £100 band A–D payment arrives in January. · Source: MHCLG Live Tables on Council Tax (1993-94 to 2026-27).
-16. **What Brits spend money on: 2001 vs 2025** (bar ranking shift: housing, food, transport, recreation) · Hook: "Where your money goes now vs 2001." · Reveal: housing and energy jump up the list. · Why: "the average person" titles are the top finance outlier (OutlierKit: 120x, 1.4M). · Source: ONS Family Spending workbook 1 (FYE 2001 to FYE 2025).
 17. **Median wealth by age: where do you rank?** (bar ranking, ages 16–24 to 75+) · Hook: "The average 30-something is worth __." · Reveal: the gap between median and mean, and how much of it is pensions and property. · Why: Damien's "by age" got 831K; "every level" titles 1.1M. · Source: ONS Wealth and Assets Survey ad-hoc 2813 (Apr 2020–Mar 2022).
 19. **330 years of interest rates: is 4% actually high?** USED (29 Nov 2026) (line race; D13 covers 1975–2026 only) · Hook: "Rates went UP. Is that bad?" · Reveal: 4% is roughly the long-run normal; 0.1% was the odd one out. · Why: Bank Rate is 4.00% and a 17 Dec rise is priced in. · Source: BoE Millennium of Macroeconomic Data v3.1 (to 2016) plus BoE Bank Rate database (1694–now).
 
@@ -60,11 +53,15 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
 21. **Richest UK regions: disposable income per head, 1997–2024** (bar race) · Hook: "Where does your region rank?" · Reveal: London pulls away; the region at the bottom. · Why: "Where do you live?" (D02) is our best data video; "where do you rank" is the top pattern. · Source: ONS regional GDHI, all ITL regions XLSX (1997–2024, released 19 Aug 2026).
 22. **What income puts you in the top 1%? 1992–2024** (line race of the 10th, 50th, 90th, 99th percentiles) · Hook: "The top 1% starts at £__." · Reveal: how far the 99th line pulled away from the median. · Why: Fraz 405K (78×) and Jack 44× with "average Brit" hooks. Differs from idea 5 (one year, ASHE) because it's 30 years of HMRC data. · Source: HMRC Table 3.1a, percentile points of total income before and after tax, 1992-93 to 2023-24 (ODS).
 23. **Britain's December credit card bill, 1993–2025** (bar race of December net card borrowing by year) · Hook: "Every December we put £__ more on cards." · Reveal: the record December, against this year. · Why: debt shocks are our winner (G05 485); seasonal. · Source: BoE Database, credit card lending VZQX (full code probably LPMVZQX; confirm), monthly from Apr 1993. Use by 15 Jan.
-24. **Least affordable councils: house price as years of pay, 1997–2024** (top-10 bar race by local authority) · Hook: "In your area, a house costs __ years of pay." · Reveal: the place that went from 4 years to 12+. · Why: local "where do you live" hook; differs from D07 (minimum wage, regions) by using median pay and councils. · Source: ONS house price to workplace-based earnings ratio, median, by local authority (1997–2024, XLSX).
-25. **How much of every £1 Brits save, 1963–2026** (line race) · Hook: "In lockdown we saved like never before. Now?" · Reveal: the 2020 spike vs the lows (check values). · Why: January saving resolutions; simple single line. · Source: ONS household saving ratio NRJS (quarterly 1963 Q1–2026 Q2).
-26. **Personal insolvencies: the 2009 peak vs today** (line race) · Hook: "January is when the debt bills land." · Reveal: whether 2026 is near the 2009 peak (check). · Why: January debt season; pairs with idea 23. · Source: Insolvency Service long-run individual insolvency CSV (to Sep 2026; check the start year). Use by 31 Jan.
-27. **How much of your fill-up is tax, 1989–2026** (stacked line race: duty + VAT vs pump price) · Hook: "Of your £__ fill-up, the Treasury takes __." · Reveal: duty rose from 17.72p a litre in 1989. · Why: fuel is still the biggest inflation story (motor fuel +33.2%); differs from D12 (prices) and G17 (VAT at £3). · Source: HMRC Hydrocarbon Oils Bulletin historical duty rates (1989–2022) plus gov.uk fuel duty rates 2026-27, with DESNZ pump prices.
-28. **300 years of UK national debt** (line race, % of GDP) · Hook: "Is the UK more in debt than ever?" · Reveal: the Napoleonic and WW2 peaks dwarf today. · Why: "is 4% high?" style myth-busting (idea 19 USED); ONS debt figure out 22 Dec. · Source: OBR historical public finances database (about 1700–2022-23, XLSX) plus ONS HF6X for the latest month.
+### Added 12 Dec 2026
+29. **Every energy price cap, 2019–2027** (line race, quarterly typical bill) · Hook: "On 1 Jan your energy cap hits £2,166. In 2019 it was £__." · Reveal: the 2022–23 peak vs the new cap (check values). · Why: the 26% rise lands 1 Jan; Full Fact's 8 Dec check on viral energy-bill claims shows the appetite. · Source: Ofgem energy price cap levels page (quarterly tables and spreadsheets, Jan 2019–Mar 2027).
+30. **The deposit penalty: 2-year fix at 75% vs 90% vs 95% LTV** (line race) · Hook: "Same house. A smaller deposit costs you __% more." · Reveal: the gap at its widest (2022–23?) and today. · Why: housing is our winner (G06 892, D02 274); mortgage rates at a 3-year high. · Source: BoE quoted household interest rates by LTV (monthly; 75% from 1995, some LTV series from 2011 or 2012; check each series).
+31. **New build vs existing homes: the new-build premium, 1995–2026** (two-line race) · Hook: "A new build costs __% more. Then you sell it." · Reveal: how wide the premium got. · Why: "Your First Home" scheme opens in February (Trustnet); housing wins. · Source: HM Land Registry UK HPI full file (new build vs existing, 1995 on).
+32. **Britain's student debt: £294.6bn and rising** (line race of outstanding balance) · Hook: "Students owe more than __." · Reveal: £294.6bn in 2025-26 against 2013-14 (check the start value). · Why: the Lifelong Learning Entitlement starts 1 Jan; a "debt shock" angle. · Source: DfE Student Loans in England 2025-26 (balances from 2013-14, repayments from 2006-07).
+33. **How much Brits put in ISAs each year** (bar race by tax year) · Hook: "Brits put £135.7bn into ISAs last year." · Reveal: cash vs stocks and shares over time, and the year cash won. · Why: January ISA season; the £20K limit was kept at the Budget. · Source: HMRC Annual Savings Statistics 2026 (£135.7bn in 2024-25, 16.8m accounts; check the first year in the tables).
+34. **Shopping basket 2020 vs 2026: the 10 items that rose the most** (bar ranking) · Hook: "One item in your basket is up __%." · Reveal: the biggest riser, plus a shrinkflation note. · Why: Action for Children's Christmas dinner (+54% in 10 years) and "then vs now" keep going viral; ours is sourced. · Source: ONS Shopping Prices Comparison Tool (650+ items from Jan 2020, "download all data").
+35. **Bank Rate vs your credit card rate, 1995–2026** (two-line race) · Hook: "Bank Rate fell to 0.1%. Your card didn't." · Reveal: the card rate barely moved while Bank Rate collapsed. · Why: debt shocks are our second winner (G05 485); the 17 Dec decision. · Source: BoE quoted household rates, credit card series, plus the BoE Bank Rate database.
+36. **Where the welfare bill goes: state pension vs everything else** (bar ranking) · Hook: "The biggest benefit isn't the one you think." · Reveal: the state pension's share of DWP spending. · Why: myth-busting format; ties to G11 and D06. · Source: DWP benefit expenditure and caseload tables 2026 (updated 24 Nov 2026; check the years in the files).
 
 ## What If ideas
 
@@ -96,19 +93,22 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
 14. **What if you paid for Christmas with Buy Now Pay Later?** · Hook: "14% of us will. 22% of Millennials." · Reveal: three "pay in 3"s stack into January, the 42-day month. · Why: IPA data; the debt-trap angle (G05 got 485).
 15. **What if you took a 40-year mortgage instead of 25?** USED (29 Nov 2026) (G24) · Hook: "Lower payments. What's the catch?" · Reveal: the extra interest paid. · Why: affordability is squeezed by 5.5–6% rates; housing and debt combined.
 16. **What if you rented forever instead of buying?** · Hook: "Two friends, same pay. One rents, one buys." · Reveal: the pot at 65 under realistic rent rises. · Why: ONS rents data; housing is our winner; it also pilots the two-character format.
-17. **What if your UK salary came with US healthcare bills?** · Hook: "Americans can't believe our £30K." · Reveal: what's left after US insurance and deductibles. · Why: UK vs USA is Money Stories' best format, and comes back on LADbible regularly.
-19. **What if you'd saved for a deposit in the new First Time Buyer ISA?** · Hook: "The government adds 25%." · Reveal: £4K a year becomes £__ after 5 years (bonus on up to £4K; starts 2029; check details). · Why: Budget news; ties to G19 (deposit) from a new angle.
 20. **Two flatmates, same salary — Part 1** (series pilot) · Hook: "Same job. Same pay. £100K apart at 50." · Reveal: Part 1 shows only the first fork (rent vs buy, or car vs ISA), with "Part 2 tomorrow". · Why: Stickify's Part 2 got 429K; YouTube Shorts Series plays episodes in order; Sketchinance's long version flopped (828 views), so the short, numbered form is the test.
 
 ### Added 5 Dec 2026
-21. **What if you followed the government's "Be Ready" stockpile advice?** · Hook: "The government wants you ready for 3 days. Here's the bill." · Reveal: the cost of a 3-day kit for a family (check gov.uk "Be Ready" advice). · Why: The Invisible Hand's stockpile video hit 3.9M in 4 days; YouGov: 30% have a stockpile, 23% bought items last month.
 22. **What if you split the bills by pay, not 50/50?** (two-character) · Hook: "She earns £25K, he earns £50K. Who pays the rent?" · Reveal: what each has left under 50/50 vs proportional. · Why: @money.lied's animated couple budgeting got 620K (26 Nov); pilots our two-character format.
 23. **What if you earned £100,000: the 60% tax trap** · Hook: "A £10,000 pay rise. You keep £4,000." · Reveal: the personal allowance taper between £100K and £125,140 (check 2026-27 figures). · Why: shock-statement hooks win (Virlo 33%); @frank.vito5's UK tax rant 1,167× usual.
-24. **What if inflation hit 5% next summer?** · Hook: "The Bank of England's own forecast: about 5%." · Reveal: next Christmas's £647 becomes £__; the pay rise you need just to stand still. · Why: BoE November minutes (4.5% Q1, about 5% Q2 2027); CPI out 16 Dec.
-25. **What if your £10,000 sat in easy access all of 2027?** · Hook: "Your bank pays 2.54%. Prices rise 3.6%." · Reveal: about £100 lost in real terms vs a 4.51% 1-year bond. · Why: Moneyfacts (16 Nov); January ISA season; differs from G12 (big-bank loyalty).
-26. **What if you lived in your overdraft for a year?** · Hook: "£1,000 overdrawn. Just £__ a day?" · Reveal: the yearly cost at a typical overdraft rate (check current rates). · Why: debt-trap shocks are our second-best video (G05 485).
-27. **What if you moved from London to the North East on the same salary?** · Hook: "Same job. Same pay. Different postcode." · Reveal: the rent/house-price gap and what's left each month. · Why: "where do you live" hook (D02); ONS GDHI and HPI data back it.
 28. **What if you did the 1p-a-day challenge in 2027?** · Hook: "1p on 1 Jan, 2p on 2 Jan…" · Reveal: £667.95 by 31 Dec, and the December crunch (£3.65 on the last day). · Why: new-year savings challenges are rising (@thesheetflow 268K, 2 Dec). Post 28 Dec–3 Jan.
+
+### Added 12 Dec 2026
+29. **What if UK energy bills were priced like Germany's or Poland's?** · Hook: "That viral post says Poles pay £165. It's wrong." · Reveal: the real household comparison, then what our £2,166 cap would be at their prices (find a proper household-price source, such as Eurostat, before scripting). · Why: Full Fact called the £2,350 vs £165 posts misleading on 8 Dec; the cap rises 26% on 1 Jan.
+30. **What if you bought the average £297K home with 5% down vs 25%?** · Hook: "Same house. One pays £__ more a month." · Reveal: the monthly and lifetime cost gap at today's LTV rates. · Why: Lloyds November average £297,055; housing is our best theme. Pairs with data idea 30.
+31. **What if you won £1 million this Christmas?** · Hook: "Tax-free. Now watch it disappear." · Reveal: how long it lasts on average UK spending, against at 4.59% in a 1-year bond. · Why: Christmas lottery season; our first video ("everyone gets £1M") was a What If classic.
+32. **What if you'd maxed your ISA every year since 1999?** · Hook: "ISAs started in 1999. If you'd filled one every year…" · Reveal: total paid in vs the pot in cash vs stocks and shares (check the yearly limits). · Why: January ISA season; compounding videos are our core.
+33. **What if you bought a new build vs a 10-year-old house?** · Hook: "Brand new. Lost £__ the day you got the keys?" · Reveal: the new-build premium against resale value. · Why: "Your First Home" scheme in February; housing wins. Pairs with data idea 31.
+34. **What if a recession hit in 2027?** · Hook: "The economy just flatlined: 0.0% in October." · Reveal: what 2008–09 did to jobs, house prices and savings rates (ONS unemployment, Land Registry, BoE). · Why: ONS GDP 11 Dec; November GDP out 15 Jan.
+35. **What if you missed the 31 January tax deadline?** · Hook: "One day late: £100. Three months late: £__." · Reveal: the penalties stacking up (check gov.uk penalty rules). · Why: Self Assessment deadlines on 30 Dec and 31 Jan; practical search topic.
+36. **What if you fixed for 5 years instead of 2?** · Hook: "5.97% or 5.98%. Same rate, very different gamble." · Reveal: the 2- and 5-year paths if rates rise to 5% inflation vs fall back. · Why: Moneyfacts 3 Dec; BoE 17 Dec; mortgage shocks are our winner.
 
 ## Money mindset ideas
 
@@ -117,14 +117,6 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
    - Reveal: the median is far below the mean.
    - Why: Damien's version got 831K.
    - Source to verify next run: ONS Wealth and Assets Survey.
-2. **POV: You became the rich friend** (start of the POV series)
-   - Hook: "Same school, same pay…"
-   - Reveal: one habit, compounded.
-   - Why: Money Life POV's version got 344K.
-3. **Why everything changes after your first £20,000 saved**
-   - Hook: "The first £20K is the hardest."
-   - Reveal: compound growth starts to do the work, and it's a full ISA allowance.
-   - Why: British Finance with Jack's version got 138K.
 4. **Your pay rise is worth 0.4%** USED (22 Nov 2026)
    - Hook: "You got a raise. You're not richer."
    - Reveal: real wages explained in 60 seconds.
@@ -134,10 +126,6 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
    - Reveal: "the January you" after Christmas.
    - Why: MoneySuperMarket figure; very seasonal.
    - Use by: 24 Dec.
-6. **The emergency fund number for UK life**
-   - Hook: "How long could you last if your pay stopped tomorrow?"
-   - Reveal: 3 months of average bills is £__.
-   - Why: OutlierKit flags "emergency fund" as a rising topic (18x).
 7. **Signs you're doing better financially than you think**
    - Hook: "If you do 3 of these, you're ahead of most Brits."
    - Reveal: the median salary is £40,911 (ONS ASHE).
@@ -146,7 +134,6 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
 ### Added 28 Nov 2026
 8. **Your Christmas at every salary level (£15K to £150K)** USED (29 Nov 2026) (G29) · Hook: "On £15K, Christmas looks like this…" · Reveal: £647 is a different share of pay at each level. · Why: Dark Ledger's "Your Life at Every Salary Level" got 300K and "Every Level of Wealth" 1.1M. Use by 24 Dec.
 9. **10 shocking money stats about the average Brit (2026)** · Hook: "Number 1: 55% of us started this year in debt." · Reveal: rapid-fire, each stat sourced on screen. · Why: OutlierKit's top finance outlier type (120x; Humphrey Yang 1.4M).
-10. **How the bank treats you at every savings level (£0 to £1M)** · Hook: "At £0 they charge you. At £1M they call you." · Reveal: overdraft fees, then the FSCS £85K limit (check the current limit), then private banking. · Why: Dark Ledger's version got 1.1M.
 11. **POV: You're the only one in the family not in debt this January** · Hook: "55% of Brits started 2026 in debt." · Reveal: one habit, saving £12.44 a week from February. · Why: POV Finance 667K / 369K; Confused.com stat.
 12. **POV: You chose being rich over looking rich** USED (29 Nov 2026) (G31) · Hook: "Same street. One has the new car." · Reveal: the PCP payments over 10 years vs an ISA. · Why: POV Finance's "Chose Wealth Over Looking Rich" got 369K.
 14. **The January you: 29% take over a month to recover from Christmas** · Hook: "It's not the 25th that hurts. It's 31 Jan." · Reveal: £647 against the 42-day month. · Why: Confused.com data; post in the first week of January.
@@ -155,9 +142,13 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
 15. **Once you understand inflation, you'll never leave savings at 1% again** · Hook: "Your bank is quietly taking £__ from you." · Reveal: real return at 1.16% vs 3.6% CPI. · Why: the "Once you understand X, you can't be fooled" title pattern (LITTLE BIT BETTER 1.1M, 48×; PENNY 267K).
 16. **Explained Like You're 5: why your mortgage goes up when prices go up** (ELI5 series pilot) · Hook: "Stick figure buys a bun. Then everyone wants buns." · Reveal: inflation → Bank Rate → your 5.97% fix. · Why: PENNY's ELI5 series (117K); named series build follow-through.
 17. **The 2027 money reset: 3 numbers to know before 1 January** · Hook: "Three things change your money in 2027." · Reveal: energy cap £2,166, minimum wage £13.21 from April, personal allowance frozen to 2031. · Why: new-year framing is starting to appear in finance TikTok; all sourced. Use by 10 Jan.
-18. **What pay rise do you need in 2027 just to stand still?** · Hook: "Ask for 5%. Here's why." · Reveal: BoE sees CPI around 5% by Q2 2027. · Why: "you're not richer" angle worked for G10; January pay reviews.
-19. **UK money "rules" copied from America that don't work here** · Hook: "Your credit score, your 401(k)… wait." · Reveal: UK versions (ISA, workplace pension match). · Why: UK vs USA is Money Stories' best format; The Invisible Hand's "Living in America Isn't Better" got 610K.
-20. **How long would £1,000 last the average UK household?** · Hook: "The average home burns through £__ a week." · Reveal: £1,000 lasts __ days. · Why: "average Brit" outlier pattern; emergency-fund theme. · Source: ONS Family Spending (latest FYE).
+### Added 12 Dec 2026
+21. **Are you paid well for your age? (UK)** · Hook: "The average 25-year-old earns £__." · Reveal: median pay by age band; the peak age. · Why: @frazfinance's "doing well for your age" got 405K (78×); different from Mindset 1, which covers savings. · Source: ONS ASHE 2026 Table 6 (by age).
+22. **The year-end money check: 5 numbers to know before 2027** · Hook: "Do you know these 5 numbers about yourself?" · Reveal: net worth, savings rate (UK average from ONS NRJS), debt, pension pot, emergency fund. · Why: year-end recap trend ("2026 exit song", "A Random Day In"). Use by 3 Jan.
+23. **Locked in for 2027: the no-spend January maths** · Hook: on the "locked in" Huss Huss Huss trend: "31 days. No takeaways. No coffees." · Reveal: what the average household saves (ONS Family Spending) and that amount in a 4.59% bond. · Why: "Huss Huss Huss" is rising for "locked in" clips. Post 1–5 Jan.
+24. **£1 a day for a year: your bank vs an ISA** · Hook: "£365. Boring. Now do it for 20 years." · Reveal: 20 years at easy access 2.68% vs a 4.59% fix vs 7% invested (illustration). · Why: tiny-habit compounding is our core.
+25. **2026 in prices: the year your money changed** (month-by-month stick-figure recap) · Hook: "January: £__ for a pint. December: …" · Reveal: the biggest riser and faller of 2026 (petrol's record 16.2p fall). · Why: year-end recap formats are rising and none is about money. Use by 3 Jan.
+26. **The 5 scams of winter, priced** · Hook: "This text cost a Brit £__." · Reveal: the average loss per scam type (find a UK Finance or Action Fraud figure). · Why: Trading Standards Scotland's warning on 9 Dec; trust-building.
 
 ## Trending ideas
 
@@ -173,7 +164,7 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
    - Hook: "Paid early in December? Your money has to last about 40 days."
    - Reveal: daily budget maths.
    - Why: most people are paid on the last working day (30 Nov), and December pay often comes early.
-5. **Will the Bank of England raise rates again on 17 Dec?** (use by 18 Dec; updated 5 Dec: Reuters poll, 64 of 65 economists expect a HOLD, with a rise to 4.25% in Feb, so script both outcomes)
+5. **Will the Bank of England raise rates again on 17 Dec?** (use by 18 Dec; updated 12 Dec: views now split. Breeden says a rise is "in play but not assured"; Aberdeen and Schroders lean towards a hold, Quilter towards a rise. Script both outcomes. Includes the old Trending 13: what +0.25% costs on a £200k tracker and pays on £10K saved)
    - Hook: "Rates went UP last month…"
    - Reveal: what +0.25% costs on a £200k mortgage, and what it pays a saver.
    - Why: Bank Rate is 4% after the first rise in 3+ years.
@@ -181,29 +172,28 @@ Added 21 Nov 2026 unless stated; the "Added 28 Nov" blocks come from research/20
    - Hook: "Petrol is up a third, food is barely moving."
    - Reveal: the new CPI figure on 16 Dec.
    - Why: CPI is the monthly news peg.
-7. **Your savings interest gets taxed more from April** (use by 31 Dec)
-   - Hook: "The Budget change nobody noticed."
-   - Reveal: 20% becomes 24%, so use your ISA before April.
-   - Why: a Budget 28 Oct change.
-8. **The £100 council tax payment: who gets it and what it buys** (use by 31 Jan)
+8. **The £100 council tax payment: who gets it and what it buys** (use by 31 Jan; updated 12 Dec: payments start Mon 4 Jan in England, about 20M band A–D households, about 13M paid automatically; letters from mid-Dec to non-Direct-Debit payers, bank details due by 1 Mar (MSE, IBTimes))
    - Hook: "Free £100 from January?"
    - Reveal: bands A–D only, paid by councils from January, against a £443 cap rise (so £100 covers about 23% of it). Updated 28 Nov.
    - Why: Budget measure, paid from January 2027.
 
 ### Added 28 Nov 2026
-10. **House prices are falling: good news or bad?** (use by 10 Dec; updated 5 Dec: Nationwide Nov 0.0% y/y, weakest since Jan 2024, £273,104; Lloyds Nov out 7 Dec) · Hook: "The biggest fall since 2023." · Reveal: a buyer saves £__, but on a 5.5% fix the monthly cost is still up. · Why: Lloyds HPI −1.2% year on year; Nationwide Nov HPI due about 1 Dec (confirm).
 11. **The £10 Christmas Bonus has been £10 since 1972** USED (29 Nov 2026) (G28) (use by 13 Dec) · Hook: "Pensioners get £10 for Christmas. Since 1972." · Reveal: worth about £__ today in 1972 money (CPI). · Why: the qualifying week is 7–13 Dec; check the details on gov.uk before scripting.
-13. **What a 0.25% rate rise costs you on 17 Dec** (use by 19 Dec) · Hook: "4% to 4.25%. So what?" · Reveal: +£__ a month on a £200k tracker, +£__ a year on £10K saved. · Why: markets price a December hike; post the morning of the decision. Pairs with Trending 5.
-14. **Missed the last posting date? What Christmas delivery really costs** (use by 21 Dec) · Hook: "2nd Class deadline: 18 Dec." · Reveal: the cost of a 2nd class stamp vs Special Delivery for the same card. · Why: Royal Mail dates; a practical search topic.
-15. **Christmas dinner at January's energy prices** (use by 24 Dec) · Hook: "Your oven on Christmas Day, priced at 32.69p a unit." · Reveal: the cost of the full cook, now vs at the new cap. · Why: the £2,166 cap and seasonal timing.
 16. **New student loans from 1 January: a 40-year debt** (use by 10 Jan) · Hook: "Starting a course in January? New loan rules." · Reveal: £25K repayment threshold, written off after 40 years; the total repaid on an average salary. · Why: the Lifelong Learning Entitlement starts 1 Jan 2027 (gov.uk).
 
 ### Added 5 Dec 2026
 17. **Mortgage rates just hit a 3-year high** (use by 16 Dec) · Hook: "5.97% on a 2-year fix." · Reveal: £200K over 25 years now vs a year ago (both fixes up more than a point). · Why: Moneyfacts 3 Dec; housing/debt is our winning theme.
-18. **Lloyds house price index, November** (use by 12 Dec; post on 7 Dec) · Hook: "Are house prices still falling?" · Reveal: the new figure against October's −1.2% y/y and Nationwide's 0.0%. · Why: same-day news peg; housing is our winner.
 19. **Is inflation heading for 5%? November CPI** (use by 18 Dec; post 16 Dec) · Hook: "The Bank thinks 5% by summer." · Reveal: the new CPI figure (October 3.6%) and what it means for 17 Dec. · Why: CPI is the monthly news peg; BoE minutes.
 20. **The 30 December tax deadline nobody knows** (use by 30 Dec) · Hook: "File by 30 Dec or pay it all in one go." · Reveal: paying through your tax code if you owe less than £3,000 (check the limit on gov.uk). · Why: practical search topic; gov.uk deadline.
-21. **Diesel's falling: from a 200p record to 186p** (use by 20 Dec) · Hook: "Christmas came early at the pump?" · Reveal: what a 55-litre tank saves vs the October record. · Why: PetrolPrices 5 Dec; follows our fuel videos (D12, G17).
+21. **Petrol's record fall: 16.2p in a month** (use by 24 Dec; updated 12 Dec) · Hook: "Christmas came early at the pump?" · Update: RAC says petrol fell a record 16.2p in November (171.89p to 155.69p; 55-litre fill-up £85.63, −£8.91), about 150.2p petrol and 183.7p diesel on 12 Dec (PetrolPrices). Post before the 19–23 Dec getaway. · Reveal: what a 55-litre tank saves vs the October record. · Why: PetrolPrices 5 Dec; follows our fuel videos (D12, G17).
 22. **Did Black Friday really happen? The ONS verdict** (use by 22 Dec; post 18 Dec) · Hook: "Record £1.3bn online. Shops −11%." · Reveal: November retail sales volumes. · Why: ONS retail sales out 18 Dec; "the real number" correction hook.
-23. **Your Christmas wish list, priced** (use by 25 Dec) · Hook: on "All I Want For Christmas Is You" (up 137% on vidIQ): "£343 on presents. Here's what that buys." · Reveal: what £343 per person buys, item by item. · Why: KAYAK/OnePoll £739 a head, £343 on presents. TikTok only; check the sound is licensed for business use.
-24. **Watch your credit card debt grow** (use by 20 Dec) · Hook: "Saxophones getting louder" sound while the balance grows. · Reveal: £1,000 at a typical card rate, minimum payments (link to G05). · Why: a rising sound (1.8M est. views/hr) that suits a growing number; re-cuts a proven winner. Licensed sounds only.
+23. **Your Christmas wish list, priced** (use by 25 Dec) · Hook: on "All I Want For Christmas Is You" (up 137% on vidIQ): "£343 on presents. Here's what that buys." · Reveal: what £343 per person buys, item by item. · Why: KAYAK/OnePoll £739 a head, £343 on presents; PwC (7 Dec) says £428 per adult (women £451, men £405), £22.7bn in total. TikTok only; check the sound is licensed for business use.
+
+### Added 12 Dec 2026
+25. **House prices just rose for the first time since June** (use by 16 Dec) · Hook: "+0.2%. Is the fall over?" · Reveal: Lloyds November: +0.2% on the month, −0.7% on the year, £297,055; Northern Ireland +5.3%, London −2.8% (ITV, 7 Dec). Add Rightmove December (about 14 Dec). · Why: housing is our best theme; replaces the expired Lloyds idea.
+26. **That viral energy post is wrong: UK vs Europe bills** (use by 31 Dec) · Hook: "£2,350 here vs £165 in Poland? Full Fact says no." · Reveal: the real figures, then the 26% rise on 1 Jan. · Why: Full Fact 8 Dec; pilots 5 Dec recommendation 3 (fact-check format).
+27. **Savings rates hit a 2-year high: where your £10K should sit** (use by 31 Dec) · Hook: "Easy access 2.68%. A 1-year fix 4.59%." · Reveal: £10K for a year in each (£268 vs £459), then the 24% savings tax from April. · Why: Moneyfacts 10 Dec; ISA season starts in January.
+28. **The Christmas shrinkflation tub** (use by 24 Dec) · Hook: "Your Celebrations tub used to be 750g." · Reveal: 500g now; Christmas dinner £99.59, up 54% in 10 years; turkey £53.06 (Action for Children). · Why: then-vs-now keeps going viral; sourced.
+29. **Your gym membership, per visit** (use by 15 Jan) · Hook: "David Lloyd just put fees up 25%." · Reveal: the cost per visit if you go 4 times a month vs 12 (find a typical fee). · Why: MSE 8 Dec; January gym resolutions.
+30. **Paid early for Christmas: the long wait to January** (use by 24 Dec) · Hook: "Benefits paid on 24 Dec. Next payment __." · Reveal: the daily budget across the gap (check gov.uk payment dates; the source is third-party). · Why: G18 ("42-day month") covered wages; this covers benefits and pensions.
+31. **Your investment platform got hacked: is your money safe?** (use by 24 Dec) · Hook: "Hargreaves Lansdown hit by a cyber attack." · Reveal: what FSCS protects and up to what limit (check the current limit) vs what a data breach actually risks. · Why: MSE 11 Dec; millions of UK investors are on one platform.
