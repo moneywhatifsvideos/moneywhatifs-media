@@ -1,0 +1,510 @@
+{
+ "slug": "TheMoneyWhatIfs_G36_split_bills_by_pay",
+ "title": "Split the Bills 50/50 or by Pay? 💑💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Illustration: £25,000 and £50,000 salaries, take-home after 2026-27 income tax and NI (England), £2,000 a month of shared bills. No pension or student loan.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "50/50 BILLS",
+    "size": 110
+   },
+   {
+    "text": "56% vs 30% OF PAY",
+    "c": "gold",
+    "size": 96
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Same flat, same bills, split fifty-fifty. She has seven hundred and ninety-three pounds left. He has two thousand two hundred and ninety-three."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "50/50",
+     "x": 540,
+     "y": 360,
+     "size": 130,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 110,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 793,
+     "to": 793,
+     "dur": 0,
+     "c": "red",
+     "label": "her money left"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 800,
+     "size": 110,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 2293,
+     "to": 2293,
+     "dur": 0,
+     "c": "white",
+     "label": "his money left"
+    },
+    {
+     "k": "fig",
+     "x": 360,
+     "y": 1200,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 720,
+     "y": 1200,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "gold"
+    }
+   ],
+   "spots": [
+    [
+     360,
+     50
+    ],
+    [
+     720,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "She earns twenty-five thousand pounds a year. He earns fifty thousand. Same flat, same bills, very different pay."
+   ],
+   "els": [
+    {
+     "k": "fig",
+     "x": 360,
+     "y": 1100,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "tag": "£25,000"
+    },
+    {
+     "k": "fig",
+     "x": 720,
+     "y": 1100,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "gold",
+     "tag": "£50,000"
+    },
+    {
+     "k": "divider",
+     "x": 540,
+     "y0": 420,
+     "y1": 1260,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "same flat",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     360,
+     60
+    ],
+    [
+     720,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "After tax and National Insurance, she takes home one thousand seven hundred and ninety-three a month. He takes home three thousand two hundred and ninety-three."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "her pay",
+       "value": 1793,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "his pay",
+       "value": 3293,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "monthly take-home",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Rent and bills come to two thousand pounds a month. Fifty-fifty means a thousand each."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£2,000 A MONTH",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "£1,000 EACH",
+       "size": 58
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 0.8
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's fifty-six percent of her pay, but only thirty percent of his."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 150,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 56,
+     "dur": 1.4,
+     "c": "red",
+     "label": "of her pay"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 150,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 30,
+     "dur": 1.4,
+     "c": "white",
+     "label": "of his pay"
+    },
+    {
+     "k": "crowd",
+     "n": 2,
+     "x0": 380,
+     "x1": 700,
+     "y": 1200,
+     "s": 0.7,
+     "hero": 0,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Split by take-home pay instead, and they both spend thirty-nine percent. She pays seven hundred and five pounds. He pays one thousand two hundred and ninety-five."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "split by pay",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 39,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "cards",
+     "y": 820,
+     "w": 300,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "pound",
+       "label": "her: £705",
+       "at": [
+        1,
+        0.3
+       ],
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "his: £1,295",
+       "at": [
+        1,
+        1.8
+       ],
+       "lit": true
+      }
+     ]
+    }
+   ],
+   "twist": true,
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Now she has one thousand and eighty-eight pounds left. He still has one thousand nine hundred and ninety-eight."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "her left",
+       "value": 1088,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "his left",
+       "value": 1998,
+       "at": [
+        0,
+        3.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "money left each month",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Fifty-fifty is equal. It isn't always fair. Some couples split the bills by pay, and keep their fun money separate. Others pay the same percentage into a joint account."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "EQUAL ISN'T FAIR",
+     "x": 540,
+     "y": 400,
+     "size": 100,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "coins",
+     "at": 0.8,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 560,
+     "y1": 1100
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "How do you split the bills, fifty-fifty or by pay? No judgement."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "50/50 or by pay?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

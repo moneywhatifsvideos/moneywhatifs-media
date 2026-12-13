@@ -1,0 +1,496 @@
+{
+ "slug": "TheMoneyWhatIfs_G44_christmas_dinner_54_percent",
+ "title": "Christmas Dinner Is Up 54% in 10 Years 🎄🦃",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Christmas dinner: Zable analysis quoted by Action for Children (Dec 2026), per household. Food prices: ONS CPI food & non-alcoholic drinks index (D7BU), Oct 2016 to Oct 2026.",
+ "thumbnail": {
+  "scene": 1,
+  "lines": [
+   {
+    "text": "CHRISTMAS DINNER",
+    "size": 100
+   },
+   {
+    "text": "+54% IN 10 YEARS",
+    "c": "gold",
+    "size": 104
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Christmas dinner now costs ninety-nine pounds fifty-nine. That's up fifty-four percent in ten years."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "CHRISTMAS DINNER",
+     "x": 540,
+     "y": 360,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 99.59,
+     "to": 99.59,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "+54% in 10 years",
+     "x": 540,
+     "y": 730,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 960,
+     "s": 2.2,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's per household, in figures quoted by Action for Children. That implies about sixty-five pounds ten years ago."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "action for children · 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "10 years ago",
+       "value": 65,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white",
+       "sub": "approx"
+      },
+      {
+       "label": "2026",
+       "value": 99.59,
+       "at": [
+        1,
+        0.4
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The turkey alone is now fifty-three pounds and six pence. More than half the whole dinner."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "the turkey",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 53.06,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "more than half the dinner",
+     "x": 540,
+     "y": 680,
+     "at": [
+      1,
+      0.2
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Food prices overall rose about forty-nine percent over the same ten years, says the ONS. That's a lot, but it's not fifty-four."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ons · food prices",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 49,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "curve",
+     "ys": [
+      96.8,
+      100.6,
+      101.5,
+      102.8,
+      103.4,
+      104.7,
+      121.7,
+      134.0,
+      136.5,
+      143.2,
+      144.6
+     ],
+     "at": 0.6,
+     "dur": 3.0,
+     "box": [
+      150,
+      640,
+      930,
+      1120
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "2016"
+      ],
+      [
+       1,
+       "2026"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So Christmas dinner rose faster than food prices overall, on these figures. And some treats didn't just cost more. They shrank."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "bag",
+       "label": "dinner +54%",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "bag",
+       "label": "food +49%",
+       "at": [
+        0,
+        2.0
+       ],
+       "lit": true
+      },
+      {
+       "icon": "question",
+       "label": "shrinking?",
+       "at": [
+        1,
+        0.6
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "One famous Christmas chocolate tub went from seven hundred and fifty grams to five hundred. A third less chocolate."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "one chocolate tub",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      3.0
+     ],
+     "prefix": "",
+     "suffix": "g",
+     "dec": 0,
+     "maxw": 900,
+     "from": 750,
+     "to": 500,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 1,
+     "cols": 3,
+     "fill": [
+      [
+       [
+        1,
+        0.3
+       ],
+       1,
+       1.0
+      ]
+     ],
+     "y": 900,
+     "cell": 150,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ],
+   "dings": [
+    [
+     1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "If the price stayed the same, that's fifty percent more per gram. Shrinkflation is the inflation you can't see on the label."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 50,
+     "dur": 1.4,
+     "c": "red",
+     "label": "per gram"
+    },
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "SHRINKFLATION",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "LESS FOR THE SAME",
+       "size": 54
+      }
+     ],
+     "y": 820,
+     "w": 860,
+     "h": 220,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So check the price per kilo on the shelf label, not just the price on the box. It's the only fair way to compare a smaller pack."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "CHECK PRICE PER KG",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 540,
+     "y": 700,
+     "s": 2.0,
+     "pop": true,
+     "at": 0.6,
+     "c": "green"
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's the one Christmas food you'd never give up, whatever it costs this year?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what would you never cut?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

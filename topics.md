@@ -67,3 +67,27 @@
 | D13 | Bank Rate since 1975 (17% 1979, 0.1% 2020, 4% now) | data: line race | 5 Dec |
 | G25 | House prices fall 10% (10% deposit wiped out; FTB needs £2,726 less) | What If | 5 Dec |
 | G31 | Look rich or be rich (£350/mo car finance vs invested: £143,862 after 20y) | Trending · Money mindset | 6 Dec |
+
+## Week of 14–20 Dec 2026 (made 13 Dec 2026)
+| # | Topic | Type | Posted |
+|---|---|---|---|
+| G39 | House prices: Lloyds +0.2% vs Nationwide -0.2% (averages £23,951 apart) | Trending | 14 Dec |
+| D14 | Every Ofgem price cap 2019–2027 (£1,042 low, £4,279 peak, £2,166 from Jan) | data: line race | 14 Dec |
+| G32 | 2021 5-year fix (2.64%) ends at 5.98%: +£303 a month on £200k | What If | 14 Dec |
+| D19 | Pay growth vs CPI 2001–2026 (prices beat pay in 102 of 307 months) | data: line race | 15 Dec |
+| G33 | Christmas on buy now, pay later (1 in 7; £285 due in the new year; FCA-regulated) | What If | 15 Dec |
+| G40 | £1 a day for 20 years: £9,666 / £11,973 / £15,937 | Trending · Money mindset | 15 Dec |
+| G34 | £100K tax trap (keep £3,800 of £10,000; 62%) | What If | 16 Dec |
+| G41 | Petrol's record 16.2p fall; diesel still 33.5p more | Trending | 16 Dec |
+| D20 | Food CPI vs all-items CPI 1989–2026 (food peak 19.1%, Mar 2023) | data: line race | 16 Dec |
+| G42 | BoE decision day: hold or 4.25% (tracker +£30/mo, saver +£25/yr) | Trending | 17 Dec |
+| G35 | 5% vs 25% deposit on £297,055 (+£444/mo; £361 is loan size) | What If | 17 Dec |
+| D18 | Youth unemployment 16–24 vs all ages 1992–2026 (15.1% vs 4.6%) | data: line race | 18 Dec |
+| G36 | Split bills 50/50 vs by pay (56% vs 30% of pay; 39% each) | What If (money truth) | 18 Dec |
+| G43 | 5 signs you're doing better than you think (FCA Financial Lives) | Trending · Money mindset | 18 Dec |
+| G37 | Missed the 31 Jan tax deadline (£1,600 filing penalties; £2k bill to £4k+) | What If | 19 Dec |
+| G44 | Christmas dinner £99.59, +54% in 10 years; shrinkflation tub | Trending | 19 Dec |
+| D15 | GDP every quarter since 1973 (7 recessions; -19.9% in 2020) | data: line race | 19 Dec |
+| G45 | 4 money numbers for 2027 (£2,166, £13.21, 24%, £3,000) | Trending · Money mindset | 20 Dec |
+| D17 | Public sector net debt 1993–2026 (26.7% to 95.8% of GDP; £3,058bn) | data: line race | 20 Dec |
+| G38 | Savings tax 24% from April 2027 (£50k at 4.59%: £311 tax; ISA cuts it to ~£90) | What If | 20 Dec |

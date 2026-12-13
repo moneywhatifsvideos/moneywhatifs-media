@@ -1,0 +1,528 @@
+{
+ "slug": "TheMoneyWhatIfs_G34_100k_tax_trap",
+ "title": "The £100K Tax Trap: Keep £3,800 of a £10,000 Rise 💷😬",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "England, 2026-27 income tax and employee NI (gov.uk). Plan 2 student loan: 9% above the threshold. Scotland differs. Not financial advice.",
+ "thumbnail": {
+  "scene": 6,
+  "lines": [
+   {
+    "text": "£10,000 PAY RISE",
+    "size": 100
+   },
+   {
+    "text": "YOU KEEP £3,800",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Get a ten thousand pound pay rise from a hundred grand, and you keep just three thousand eight hundred."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "THE £100K TAX TRAP",
+     "x": 540,
+     "y": 360,
+     "size": 84,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 3800,
+     "to": 3800,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "of a £10,000 pay rise",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "pound",
+     "x": 540,
+     "y": 960,
+     "s": 2.4,
+     "pop": true,
+     "at": 0,
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Above a hundred thousand pounds a year, your tax-free personal allowance starts to vanish."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "personal allowance · 2026-27",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 12570,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 800,
+     "s": 1.6,
+     "pop": true,
+     "at": 1.2,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1210,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "You lose one pound of it for every two pounds you earn over a hundred thousand. At a hundred and ten thousand, five thousand pounds of it is gone."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "allowance left at £110,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": [
+      1,
+      0.4
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 12570,
+     "to": 7570,
+     "dur": 1.8,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       [
+        0,
+        1.0
+       ],
+       4,
+       2.5
+      ]
+     ],
+     "y": 880,
+     "cell": 100,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So the rise is taxed at forty percent. That's four thousand pounds."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "40% ON THE RISE",
+       "size": 64,
+       "c": "gold"
+      },
+      {
+       "text": "£4,000",
+       "size": 70
+      }
+     ],
+     "y": 500,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Then forty percent on the five thousand of allowance you lost. Another two thousand. Plus two percent National Insurance, two hundred pounds."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "tax on rise",
+       "value": 4000,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "lost allowance",
+       "value": 2000,
+       "at": [
+        0,
+        1.5
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      },
+      {
+       "label": "NI",
+       "value": 200,
+       "at": [
+        1,
+        0.4
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 200,
+     "gap": 80,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "the bill on £10,000",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     300,
+     45
+    ],
+    [
+     540,
+     45
+    ],
+    [
+     780,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's six thousand two hundred pounds out of ten thousand."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "total deductions",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 6200,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A sixty-two percent rate. Higher than the forty-seven percent paid on a millionaire's next pound of salary."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 180,
+     "at": 0.2,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 62,
+     "dur": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "vs 47% at £1 million",
+     "x": 540,
+     "y": 640,
+     "at": [
+      0,
+      2.5
+     ],
+     "inv": true,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 360,
+     "y": 1180,
+     "s": 0.9,
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 760,
+     "y": 1180,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "hat": "crown",
+     "c": "dim"
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     360,
+     60
+    ],
+    [
+     760,
+     40
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Got a Plan 2 student loan too? Another nine percent goes. You keep just two thousand nine hundred."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "with plan 2 student loan",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.6,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 3800,
+     "to": 2900,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 820,
+     "s": 1.8,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The trap runs to a hundred and twenty-five thousand, one hundred and forty pounds. Many people in it pay more into their pension to win the allowance back."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "£100,000 TO £125,140",
+     "x": 540,
+     "y": 380,
+     "size": 72,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.6,
+      "dur": 4.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would you take a pay rise if you only kept thirty-eight pence in every pound?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "would you take it?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

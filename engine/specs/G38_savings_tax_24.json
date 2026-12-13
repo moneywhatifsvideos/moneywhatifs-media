@@ -1,0 +1,529 @@
+{
+ "slug": "TheMoneyWhatIfs_G38_savings_tax_24",
+ "title": "What If Your Savings Were Taxed at 24%? 🏦💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Savings tax rates from 6 Apr 2027 (Budget 2026, LITRG). Basic-rate Personal Savings Allowance £1,000. Rate: avg 1-year fix 4.59% (Moneyfacts, 10 Dec 2026). Illustration. Not financial advice.",
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   {
+    "text": "SAVINGS TAX",
+    "size": 110
+   },
+   {
+    "text": "24% FROM APRIL",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "From April twenty twenty-seven, basic-rate taxpayers are set to pay twenty-four percent tax on savings interest."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAVINGS TAX",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 170,
+     "at": 0,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 24,
+     "to": 24,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "bank",
+     "x": 540,
+     "y": 900,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "pill",
+     "text": "from 6 april 2027",
+     "x": 540,
+     "y": 1150,
+     "at": [
+      0,
+      3.0
+     ],
+     "inv": true,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Today, it's twenty percent. Higher-rate taxpayers go from forty to forty-four percent."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "basic now",
+       "value": 20,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "%",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "basic 2027",
+       "value": 24,
+       "at": 0.8,
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "%",
+       "dec": 0,
+       "c": "gold"
+      },
+      {
+       "label": "higher 2027",
+       "value": 44,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "%",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 200,
+     "gap": 80,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "tax on savings interest",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     300,
+     45
+    ],
+    [
+     540,
+     45
+    ],
+    [
+     780,
+     45
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Say you have fifty thousand pounds in a one-year fix at today's average rate, four point five nine percent."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£50,000 SAVED",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "1-YEAR FIX · 4.59%",
+       "size": 56
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's two thousand two hundred and ninety-five pounds of interest in a year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "interest in a year",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 2295,
+     "dur": 1.6,
+     "c": "gold"
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The first thousand pounds is tax-free for a basic-rate taxpayer. The other one thousand two hundred and ninety-five is taxed."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.4,
+       4,
+       2.0
+      ]
+     ],
+     "y": 600,
+     "cell": 110,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "tax-free £1,000"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1000,
+     "size": 120,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1295,
+     "dur": 1.4,
+     "c": "red",
+     "label": "taxed"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At twenty-four percent, that's three hundred and eleven pounds of tax. Fifty-two pounds more than today."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "tax from april 2027",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 311,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "+£52 vs today",
+     "x": 540,
+     "y": 680,
+     "at": [
+      1,
+      0.2
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Put twenty thousand of it in a cash ISA, and the tax drops to about ninety pounds. The ISA limit is still twenty thousand a year."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 311,
+     "to": 90,
+     "dur": 1.6,
+     "c": "green"
+    },
+    {
+     "k": "cards",
+     "y": 820,
+     "w": 280,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "cash isa",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "£20,000 limit",
+       "at": [
+        1,
+        0.5
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 860,
+     "y": 1230,
+     "s": 0.8,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At this rate, a basic-rate saver pays tax on anything above about twenty-one thousand eight hundred pounds. A higher-rate saver, about ten thousand nine hundred."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "tax starts above · at 4.59%",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 120,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 21800,
+     "dur": 1.4,
+     "c": "white",
+     "label": "basic rate"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 120,
+     "at": [
+      1,
+      0.2
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 10900,
+     "dur": 1.4,
+     "c": "red",
+     "label": "higher rate"
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "More savers will pay tax. So it's worth checking where your savings sit before April."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "CHECK BEFORE APRIL",
+     "x": 540,
+     "y": 400,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.6
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Did you know savings interest can be taxed? Do you use an ISA?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "do you use an isa?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

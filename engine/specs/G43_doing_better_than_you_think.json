@@ -1,0 +1,526 @@
+{
+ "slug": "TheMoneyWhatIfs_G43_doing_better_than_you_think",
+ "title": "5 Signs You're Doing Better With Money Than You Think 💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "FCA Financial Lives survey 2024 (UK adults, published 2025). Not financial advice.",
+ "thumbnail": {
+  "scene": 0,
+  "lines": [
+   {
+    "text": "£1,000 SAVED?",
+    "size": 110
+   },
+   {
+    "text": "AHEAD OF 31% OF ADULTS",
+    "c": "gold",
+    "size": 84
+   }
+  ],
+  "t": 5.145791666666667
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "If you've got a thousand pounds saved, you're ahead of almost one in three UK adults."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "£1,000 SAVED?",
+     "x": 540,
+     "y": 400,
+     "size": 110,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "ahead of almost 1 in 3",
+     "x": 540,
+     "y": 580,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1000,
+     "s": 0.75,
+     "hero": 2,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The FCA's big money survey asked thousands of UK adults about their finances. It found ten percent of adults have no cash savings at all."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "fca financial lives · 2024",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 10,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "cross",
+     "x": 540,
+     "y": 820,
+     "s": 1.6,
+     "pop": true,
+     "at": 1.0,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Another twenty-one percent have less than a thousand pounds. That's thirty-one percent under a grand."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 10,
+     "cols": 10,
+     "fill": [
+      [
+       0.3,
+       31,
+       3.0
+      ]
+     ],
+     "y": 740,
+     "cell": 52,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1150,
+     "size": 110,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 31,
+     "dur": 1.4,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Sign two: you're paying into a pension. Twenty-one percent of adults who haven't retired have no pension building up."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "sign 2 · pension",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": [
+      0,
+      2.5
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 21,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1300,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Sign three: you pay your bills on time. Eight percent of adults missed bills in at least three of the last six months."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "sign 3 · bills on time",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 8,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 540,
+     "y": 820,
+     "s": 1.8,
+     "pop": true,
+     "at": 0.6,
+     "c": "green"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Sign four: you haven't been overdrawn this year. Twenty-one percent of adults were."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "sign 4 · no overdraft",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "cards",
+     "y": 600,
+     "w": 300,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "card",
+       "label": "overdrawn: 21%",
+       "at": [
+        0,
+        1.5
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         1,
+         0.5
+        ]
+       }
+      },
+      {
+       "icon": "check",
+       "label": "not you?",
+       "at": [
+        1,
+        1.0
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.9,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Sign five: no credit card or loan debt. Thirty-nine percent of adults have some, and the typical amount is two and a half thousand pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "sign 5 · no unsecured debt",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 130,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 39,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 720,
+     "size": 120,
+     "at": [
+      1,
+      0.4
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 2500,
+     "dur": 1.4,
+     "c": "red",
+     "label": "typical debt"
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 960,
+     "s": 1.6,
+     "pop": true,
+     "at": [
+      1,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So why doesn't it feel like winning? Because nobody posts their emergency fund."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "savings",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "pension",
+       "at": 0.5,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "no debt",
+       "at": 1.0,
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Being good with money is mostly quiet. Nobody claps for a paid bill. Boring is winning."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "BORING IS WINNING",
+     "x": 540,
+     "y": 520,
+     "size": 90,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 640,
+     "y1": 1100
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "How many of the five can you tick? Be honest."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how many can you tick?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

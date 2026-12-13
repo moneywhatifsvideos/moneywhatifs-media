@@ -1,0 +1,505 @@
+{
+ "slug": "TheMoneyWhatIfs_G41_petrol_record_fall",
+ "title": "Petrol Just Had Its Biggest Monthly Fall on Record ⛽📉",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "RAC Fuel Watch, Nov 2026 (UK averages; records since 2000). Latest: PetrolPrices.co.uk UK averages, 13 Dec 2026. 55-litre tank.",
+ "thumbnail": {
+  "scene": 3,
+  "lines": [
+   {
+    "text": "PETROL -16.2p",
+    "size": 110
+   },
+   {
+    "text": "BIGGEST FALL EVER",
+    "c": "gold",
+    "size": 96
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Petrol just had its biggest monthly fall on record. Sixteen point two pence a litre, in just one month."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "PETROL",
+     "x": 540,
+     "y": 380,
+     "size": 110,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 160,
+     "at": 0,
+     "prefix": "-",
+     "suffix": "p",
+     "dec": 1,
+     "maxw": 900,
+     "from": 16.2,
+     "to": 16.2,
+     "dur": 0,
+     "c": "green"
+    },
+    {
+     "k": "pill",
+     "text": "biggest monthly fall on record",
+     "x": 540,
+     "y": 760,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 540,
+     "y": 980,
+     "s": 2.2,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In November, the average litre of unleaded fell from one hundred and seventy-one point eight nine pence to one hundred and fifty-five point six nine."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "rac fuel watch · november",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": [
+      0,
+      4.0
+     ],
+     "prefix": "",
+     "suffix": "p",
+     "dec": 2,
+     "maxw": 900,
+     "from": 171.89,
+     "to": 155.69,
+     "dur": 2.0,
+     "c": "green"
+    },
+    {
+     "k": "icon",
+     "kind": "chart",
+     "x": 860,
+     "y": 480,
+     "s": 1.0,
+     "pop": true,
+     "at": 0.4,
+     "c": "green"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On a fifty-five litre tank, that's ninety-four pounds fifty-four, down to eighty-five sixty-three."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "start of nov",
+       "value": 94.54,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "white"
+      },
+      {
+       "label": "end of nov",
+       "value": 85.63,
+       "at": [
+        0,
+        3.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "green"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "55-litre tank",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's eight pounds ninety-one cheaper, every time you fill up. Fill up every week, and that soon adds up."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "saved per tank",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 8.91,
+     "dur": 1.4,
+     "c": "green"
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And it kept falling. By the thirteenth of December, petrol averaged about one hundred and fifty pence. A full tank, about eighty-two pounds fifty."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "petrolprices.co.uk · 13 dec",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "p",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 150,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 120,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 82.5,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "full tank"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1200,
+     "s": 0.6,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But diesel drivers got less. Diesel fell about ten pence in November, and it's still about one hundred and eighty-three point five."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "diesel",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "",
+     "suffix": "p",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 183.5,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 360,
+     "y": 1180,
+     "s": 0.9,
+     "pose": "shrug",
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "car",
+     "x": 760,
+     "y": 1120,
+     "s": 1.6,
+     "pop": true,
+     "at": 0,
+     "c": "red"
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     360,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's thirty-three point five pence more than petrol, on every single litre. Eighteen pounds forty-three extra on every full tank."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 620,
+     "w": 300,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "car",
+       "label": "+33.5p a litre",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "+£18.43 a tank",
+       "at": [
+        1,
+        0.3
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         1,
+         1.4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.8,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Before the Christmas getaway, check prices near you. Just five pence a litre is two pounds seventy-five on a full tank."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "CHECK BEFORE YOU FILL",
+     "x": 540,
+     "y": 380,
+     "size": 76,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 600,
+     "size": 120,
+     "at": [
+      1,
+      0.4
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 2.75,
+     "dur": 1.4,
+     "c": "green",
+     "label": "5p x 55 litres"
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.6,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Petrol or diesel? What did you pay to fill up this week?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what did you pay?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

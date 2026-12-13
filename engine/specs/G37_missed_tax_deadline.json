@@ -1,0 +1,560 @@
+{
+ "slug": "TheMoneyWhatIfs_G37_missed_tax_deadline",
+ "title": "What If You Missed the 31 January Tax Deadline? 📅💸",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "HMRC Self Assessment penalties (gov.uk). Illustration: £2,000 bill, return and payment 12 months late, interest about 8% a year (Bank Rate + 4). Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "LATE TAX RETURN",
+    "size": 100
+   },
+   {
+    "text": "£1,600 IN PENALTIES",
+    "c": "gold",
+    "size": 96
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Miss the January tax deadline by a year, and a two thousand pound bill can cost over four thousand."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "31 JANUARY",
+     "x": 540,
+     "y": 380,
+     "size": 110,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 140,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "+",
+     "dec": 0,
+     "maxw": 900,
+     "from": 4000,
+     "to": 4000,
+     "dur": 0,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 900,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "If you do Self Assessment, you must file online and pay by the thirty-first of January."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "hmrc · self assessment",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "text",
+     "text": "FILE + PAY",
+     "x": 540,
+     "y": 480,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "cards",
+     "y": 780,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "phone",
+       "label": "file online",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "pay",
+       "at": [
+        0,
+        2.5
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "One day late, and there's an instant one hundred pound penalty. Even if you owe no tax at all."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "1 day late",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 100,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "even if you owe nothing",
+     "x": 540,
+     "y": 700,
+     "at": [
+      0,
+      3.0
+     ],
+     "inv": true,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "After three months, it's ten pounds a day, for up to ninety days. That's up to nine hundred pounds more."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "3 months late · £10 a day",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "grid",
+     "rows": 6,
+     "cols": 15,
+     "fill": [
+      [
+       0.4,
+       90,
+       4.0
+      ]
+     ],
+     "y": 650,
+     "cell": 52,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1100,
+     "size": 120,
+     "at": [
+      1,
+      0.2
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 900,
+     "dur": 1.2,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At six months, another three hundred pounds, or five percent of the tax if that's more. At twelve months, the same again."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "6 months",
+       "value": 300,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "12 months",
+       "value": 300,
+       "at": [
+        1,
+        0.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "extra penalties",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's one thousand six hundred pounds, just for filing late."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "late filing penalties",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1600,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "coins",
+     "at": 0.6,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Pay late, and you're charged five percent of the unpaid tax at thirty days, six months and twelve months. On two thousand pounds, that's three hundred."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 560,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "clock",
+       "label": "30 days",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "6 months",
+       "at": [
+        0,
+        3.5
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "12 months",
+       "at": [
+        0,
+        4.5
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 900,
+     "size": 130,
+     "at": [
+      1,
+      0.6
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 300,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Plus interest, now eight percent a year. About one hundred and sixty pounds. Your two thousand pound bill has become over four thousand."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 420,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 8,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "interest a year"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": [
+      2,
+      0.2
+     ],
+     "prefix": "£",
+     "suffix": "+",
+     "dec": 0,
+     "maxw": 900,
+     "from": 2000,
+     "to": 4000,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 860,
+     "y": 760,
+     "s": 1.2,
+     "pop": true,
+     "at": [
+      2,
+      0.4
+     ],
+     "c": "red"
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1220,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So file on time, even if you can't pay yet. Filing late is what triggers the biggest penalties."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "FILE ON TIME",
+     "x": 540,
+     "y": 400,
+     "size": 100,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.6
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 580,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.2,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Be honest: have you ever filed your tax return on the last day?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "last-minute filer?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "slug": "TheMoneyWhatIfs_G42_bank_rate_decision_day",
+ "title": "Bank of England Decides Today: Hold or Hike? 🏦",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Bank Rate 4% since 5 Nov 2026 (BoE). Reuters poll, 10 Dec. Illustration: £200,000 tracker at Bank Rate + 1%, 25 years; £10,000 easy access. Not financial advice.",
+ "thumbnail": {
+  "scene": 2,
+  "lines": [
+   {
+    "text": "HOLD OR HIKE?",
+    "size": 120
+   },
+   {
+    "text": "BANK RATE 4%",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Today, the Bank of England decides. Hold at four percent, or go higher?"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "DECISION DAY",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 170,
+     "at": 0,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 4.0,
+     "to": 4.0,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "bank",
+     "x": 540,
+     "y": 900,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "pill",
+     "text": "thursday 17 december",
+     "x": 540,
+     "y": 1150,
+     "at": 0,
+     "inv": true,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Last month it raised Bank Rate from three point seven five to four percent. The first rise since twenty twenty-three."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "bank of england · 5 nov 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": [
+      0,
+      3.0
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 3.75,
+     "to": 4.0,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": [
+      0,
+      3.4
+     ],
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Economists are split. In a Reuters poll, thirty expect a hold, and twenty-six expect a rise to four point two five."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "hold",
+       "value": 30,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "rise",
+       "value": 26,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "reuters poll · economists",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "If it rises, a two hundred thousand pound tracker at Bank Rate plus one goes from one thousand one hundred and sixty-nine pounds a month to about one thousand one hundred and ninety-nine."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "£200,000 tracker · 25 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": [
+      0,
+      6.5
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 1169,
+     "to": 1199,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1200,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1220,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's about thirty pounds more a month."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.2,
+     "prefix": "+£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 30,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "coins",
+     "at": 0.5,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A saver with ten thousand pounds in easy access could earn about twenty-five pounds more a year, if their bank passes it on."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "£10,000 easy access",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.4,
+     "prefix": "+£",
+     "suffix": "/yr",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 25,
+     "dur": 1.4,
+     "c": "green"
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 0.8
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? On a fixed rate, nothing changes today. Your payment only moves when your fix ends, and two-year fixes already average five point nine seven percent."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "chart",
+       "label": "tracker",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         1.5
+        ]
+       }
+      },
+      {
+       "icon": "clock",
+       "label": "fixed",
+       "at": [
+        0,
+        2.5
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         3.5
+        ]
+       }
+      },
+      {
+       "icon": "coin",
+       "label": "savings",
+       "at": [
+        1,
+        0.5
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "pill",
+     "text": "avg 2-year fix 5.97%",
+     "x": 540,
+     "y": 1000,
+     "at": [
+      1,
+      2.5
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1240,
+     "s": 0.85,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So whatever the Bank decides, the date that matters most is when your own deal ends."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "KNOW YOUR END DATE",
+     "x": 540,
+     "y": 420,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.4
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Hold or hike? What's your guess, and how would it hit your mortgage or savings?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "hold or hike?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

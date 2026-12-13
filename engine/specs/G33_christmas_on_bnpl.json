@@ -1,0 +1,488 @@
+{
+ "slug": "TheMoneyWhatIfs_G33_christmas_on_bnpl",
+ "title": "What If You Paid for Christmas With Buy Now Pay Later? 🎄💳",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Survey: IPA/Opinium, May 2026. Spend: PwC, £428 per adult (Dec 2026). BNPL FCA-regulated from 15 Jul 2026. Illustration: pay in 3. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "CHRISTMAS ON BNPL?",
+    "size": 96
+   },
+   {
+    "text": "£285 IN THE NEW YEAR",
+    "c": "gold",
+    "size": 90
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "One in seven of us plan to pay for Christmas with buy now, pay later. Here's January."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "1 IN 7",
+     "x": 540,
+     "y": 400,
+     "size": 150,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "plan to use buy now, pay later",
+     "x": 540,
+     "y": 560,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 850,
+     "s": 2.6,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In a survey for the IPA, fourteen percent of shoppers said they would. For millennials, twenty-two percent."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ipa / opinium survey · 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 14,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 680,
+     "size": 130,
+     "at": [
+      0,
+      3.2
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 22,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "millennials"
+    },
+    {
+     "k": "crowd",
+     "n": 7,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 3,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average adult expects to spend four hundred and twenty-eight pounds on Christmas this year. Presents and celebrations, the lot."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "pwc · december 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 428,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 840,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Split it into three, and it's just one hundred and forty-two pounds sixty-seven. No interest. Feels easy."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 420,
+     "size": 130,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 142.67,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "each payment"
+    },
+    {
+     "k": "cards",
+     "y": 820,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "card",
+       "label": "now",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "january",
+       "at": [
+        0,
+        2.5
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "february",
+       "at": [
+        0,
+        3.5
+       ],
+       "lit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But two of those payments land after Christmas, in the longest wait for payday all year. And January bills don't wait."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "JANUARY",
+     "x": 540,
+     "y": 400,
+     "size": 110,
+     "at": 0,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 700,
+     "s": 2.2,
+     "pop": true,
+     "at": 0.6
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1200,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    },
+    {
+     "k": "line",
+     "y": 1220,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's two hundred and eighty-five pounds still to pay in the new year, before the first bill of twenty twenty-seven."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "still to pay after christmas",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 285,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 1,
+     "cols": 3,
+     "fill": [
+      [
+       0.8,
+       2,
+       1.6
+      ]
+     ],
+     "y": 860,
+     "cell": 150,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red"
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Since July twenty twenty-six, buy now, pay later is regulated by the FCA. It's not a payment trick. It's a loan."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "REGULATED CREDIT",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "SINCE 15 JULY 2026",
+       "size": 52
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "bank",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That means affordability checks, and clear information on what happens if you miss a payment. So add up every plan before you click, and set a reminder for each payment."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "checks",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "cross",
+       "label": "late fees",
+       "at": [
+        0,
+        2.4
+       ],
+       "lit": true
+      },
+      {
+       "icon": "phone",
+       "label": "add them up",
+       "at": [
+        1,
+        0.6
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1300,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 1.0,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Have you ever used buy now, pay later for Christmas? How did January feel?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how did january feel?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

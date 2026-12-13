@@ -1,0 +1,526 @@
+{
+ "slug": "TheMoneyWhatIfs_G39_house_prices_up_or_down",
+ "title": "House Prices Just Rose. Or Did They? 🏠📈",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Sources: Lloyds House Price Index, Nov 2026 (published 7 Dec); Nationwide House Price Index, Nov 2026.",
+ "thumbnail": {
+  "scene": 3,
+  "lines": [
+   {
+    "text": "HOUSE PRICES UP?",
+    "size": 104
+   },
+   {
+    "text": "£23,951 APART",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "UK house prices just rose for the first time since June. Or did they?"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "HOUSE PRICES",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 570,
+     "size": 160,
+     "at": 0,
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0.2,
+     "to": 0.2,
+     "dur": 0,
+     "c": "green"
+    },
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 880,
+     "s": 2.4,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The Lloyds index says prices rose zero point two percent in November. Its average home, two hundred and ninety-seven thousand and fifty-five pounds."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "lloyds hpi · november",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 130,
+     "at": 0.3,
+     "prefix": "+",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 0.2,
+     "dur": 1.4,
+     "c": "green"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 720,
+     "size": 120,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 297055,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 860,
+     "y": 450,
+     "s": 1.2,
+     "pop": true,
+     "at": 0.6,
+     "c": "green"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Nationwide says prices fell zero point two percent in the same month. Its average, two hundred and seventy-three thousand one hundred and four."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "nationwide hpi · november",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 130,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": -0.2,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 720,
+     "size": 120,
+     "at": [
+      1,
+      0.3
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 273104,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "chart",
+     "x": 860,
+     "y": 450,
+     "s": 1.2,
+     "pop": true,
+     "at": 0.6,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Same country, same month, two very different answers. Twenty-three thousand nine hundred and fifty-one pounds apart."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "lloyds",
+       "value": 297055,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      },
+      {
+       "label": "nationwide",
+       "value": 273104,
+       "at": 0.8,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "average price",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "pill",
+     "text": "£23,951 apart",
+     "x": 540,
+     "y": 1260,
+     "at": [
+      0,
+      3.0
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     3.0
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist: each index is built from its own lender's mortgage data, and measured its own way. Neither one is wrong."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "bank",
+       "label": "own data",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "chart",
+       "label": "own method",
+       "at": [
+        0,
+        2.2
+       ],
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "both right",
+       "at": [
+        1,
+        0.3
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Over the year, Lloyds says prices are down zero point seven percent. Nationwide says flat."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 450,
+     "size": 130,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": -0.7,
+     "dur": 1.4,
+     "c": "red",
+     "label": "lloyds · year"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 740,
+     "size": 130,
+     "at": [
+      0,
+      2.4
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 0.0,
+     "dur": 1.4,
+     "c": "white",
+     "label": "nationwide · year"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And where you live matters more. Northern Ireland is up five point three percent. London, the South East and the South West are down two point eight."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "n. ireland",
+       "value": 5.3,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "+",
+       "suffix": "%",
+       "dec": 1,
+       "c": "green"
+      },
+      {
+       "label": "london, se, sw",
+       "value": 2.8,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "-",
+       "suffix": "%",
+       "dec": 1,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "lloyds · annual change",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So one month's headline tells you very little. A fifth of a percent either way is mostly noise. Watch the trend, and your own area."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "WATCH THE TREND",
+     "x": 540,
+     "y": 400,
+     "size": 90,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "chart",
+     "x": 540,
+     "y": 720,
+     "s": 2.4,
+     "pop": true,
+     "at": 0.5,
+     "c": "gold"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Are house prices going up or down where you live?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "up or down near you?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

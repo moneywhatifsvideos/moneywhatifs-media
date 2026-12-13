@@ -1,0 +1,337 @@
+{
+ "slug": "TheMoneyWhatIfs_D14_energy_price_cap_since_2019",
+ "kind": "data",
+ "light": true,
+ "footnote_y": 1640,
+ "title": "Every Energy Price Cap Since 2019 ⚡💷",
+ "banner": {
+  "text": "Every UK Energy Price Cap Since 2019",
+  "highlight": "Energy Price Cap"
+ },
+ "footnote": "Ofgem default tariff cap, typical dual fuel, direct debit (usage definition changed 2020, 2023, 2026).",
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "ENERGY PRICE CAP",
+    "color": "white"
+   },
+   {
+    "text": "£2,166",
+    "color": "yellow",
+    "size": 170
+   },
+   {
+    "text": "FROM 1 JANUARY",
+    "color": "grey",
+    "size": 90
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "line_race2",
+   "x0": 2019.0,
+   "x1": 2027.25,
+   "spy": 3.6,
+   "lead": 0.5,
+   "tail": 35.0,
+   "ymin": 0,
+   "ymax": 5000,
+   "yticks": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+   ],
+   "prefix": "£",
+   "suffix": "",
+   "xstep": 1,
+   "series": [
+    {
+     "name": "Price cap",
+     "xs": [
+      2019.0,
+      2019.248,
+      2019.25,
+      2019.748,
+      2019.75,
+      2020.248,
+      2020.25,
+      2020.748,
+      2020.75,
+      2021.248,
+      2021.25,
+      2021.748,
+      2021.75,
+      2022.248,
+      2022.25,
+      2022.748,
+      2022.75,
+      2022.998,
+      2023.0,
+      2023.248,
+      2023.25,
+      2023.498,
+      2023.5,
+      2023.748,
+      2023.75,
+      2023.998,
+      2024.0,
+      2024.248,
+      2024.25,
+      2024.498,
+      2024.5,
+      2024.748,
+      2024.75,
+      2024.998,
+      2025.0,
+      2025.248,
+      2025.25,
+      2025.498,
+      2025.5,
+      2025.748,
+      2025.75,
+      2025.998,
+      2026.0,
+      2026.248,
+      2026.25,
+      2026.498,
+      2026.5,
+      2026.748,
+      2026.75,
+      2026.998,
+      2027.0,
+      2027.248
+     ],
+     "ys": [
+      1137,
+      1137,
+      1254,
+      1254,
+      1179,
+      1179,
+      1126,
+      1126,
+      1042,
+      1042,
+      1138,
+      1138,
+      1277,
+      1277,
+      1971,
+      1971,
+      3549,
+      3549,
+      4279,
+      4279,
+      3280,
+      3280,
+      2074,
+      2074,
+      1834,
+      1834,
+      1928,
+      1928,
+      1690,
+      1690,
+      1568,
+      1568,
+      1717,
+      1717,
+      1738,
+      1738,
+      1849,
+      1849,
+      1720,
+      1720,
+      1755,
+      1755,
+      1758,
+      1758,
+      1641,
+      1641,
+      1663,
+      1663,
+      1723,
+      1723,
+      2166,
+      2166
+     ],
+     "color": [
+      225,
+      40,
+      70
+     ],
+     "decimals": 0
+    }
+   ],
+   "events": [
+    {
+     "x": 2020.792,
+     "y": 1042,
+     "text": "LOWEST: £1,042",
+     "sub": "Oct 2020 to Mar 2021",
+     "dur": 3.0
+    },
+    {
+     "x": 2022.792,
+     "y": 3549,
+     "text": "+£1,578 IN ONE GO",
+     "sub": "October 2022",
+     "dur": 3.0
+    },
+    {
+     "x": 2023.042,
+     "y": 4279,
+     "text": "PEAK: £4,279",
+     "sub": "Households paid £2,500",
+     "dur": 3.5
+    },
+    {
+     "x": 2026.542,
+     "y": 1663,
+     "text": "NEW USAGE BASIS",
+     "sub": "Old basis: £1,862",
+     "dur": 1.2
+    },
+    {
+     "x": 2027.042,
+     "y": 2166,
+     "text": "£2,166 FROM 1 JAN",
+     "sub": "+£443 (+26%)",
+     "dur": 3.0
+    }
+   ],
+   "after": [
+    {
+     "at": 30.3,
+     "y": 640,
+     "items": [
+      {
+       "text": "NEW CAP FROM 1 JANUARY",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£2,166",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "UP £443 (+26%)",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 35.5,
+     "y": 640,
+     "items": [
+      {
+       "text": "THE PEAK, JAN-MAR 2023",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£4,279",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "4.1x THE 2020 LOW",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 40.7,
+     "y": 640,
+     "items": [
+      {
+       "text": "BUT HOUSEHOLDS PAID",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£2,500",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "THE ENERGY PRICE GUARANTEE",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 45.9,
+     "y": 640,
+     "items": [
+      {
+       "text": "JANUARY'S CAP IS THE",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "HIGHEST",
+       "color": "yellow",
+       "size": 100
+      },
+      {
+       "text": "SINCE JUNE 2023",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 51.1,
+     "y": 640,
+     "items": [
+      {
+       "text": "THE CAP LIMITS",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "UNIT PRICES",
+       "color": "yellow",
+       "size": 100
+      },
+      {
+       "text": "NOT YOUR TOTAL BILL",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 56.3,
+     "y": 640,
+     "items": [
+      {
+       "text": "WHAT'S YOUR",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "BILL NOW?",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "TELL ME BELOW",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

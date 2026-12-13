@@ -1,0 +1,480 @@
+{
+ "slug": "TheMoneyWhatIfs_G35_five_vs_25_percent_deposit",
+ "title": "Same House: 5% Deposit vs 25%. The Gap Is £444 a Month 🏠",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Avg price £297,055: Lloyds HPI, Nov 2026. 2-year fixes: BoE quoted rates, Oct 2026 (75% LTV 5.39%, 95% LTV 5.88%). 25-year repayment. Not financial advice.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "5% vs 25% DEPOSIT",
+    "size": 100
+   },
+   {
+    "text": "+£444 A MONTH",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Same house, same price. One buyer pays four hundred and forty-four pounds a month more."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAME HOUSE",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 130,
+     "at": 0,
+     "prefix": "+£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 444,
+     "to": 444,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 900,
+     "s": 2.6,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average UK home now costs two hundred and ninety-seven thousand and fifty-five pounds, says the Lloyds index."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "lloyds house price index · nov 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 140,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 297055,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 820,
+     "s": 2.2,
+     "pop": true,
+     "at": 0.8,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Buyer one puts down five percent, fourteen thousand eight hundred and fifty-three pounds. Buyer two puts down twenty-five percent, seventy-four thousand two hundred and sixty-four."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "5% deposit",
+       "value": 14853,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "25% deposit",
+       "value": 74264,
+       "at": [
+        1,
+        0.3
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "deposit",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A small deposit means a higher rate. Two-year fixes averaged five point eight eight percent at ninety-five percent loan to value, and five point three nine at seventy-five."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "bank of england quoted rates · oct 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 470,
+     "size": 130,
+     "at": 0.4,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 5.88,
+     "dur": 1.4,
+     "c": "red",
+     "label": "95% ltv"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": [
+      0,
+      5.0
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 5.39,
+     "dur": 1.4,
+     "c": "green",
+     "label": "75% ltv"
+    },
+    {
+     "k": "fig",
+     "x": 860,
+     "y": 1220,
+     "s": 0.8,
+     "pose": "point",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Over twenty-five years, buyer one pays one thousand seven hundred and ninety-eight pounds a month. Buyer two, one thousand three hundred and fifty-four."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "5% deposit",
+       "value": 1798,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      },
+      {
+       "label": "25% deposit",
+       "value": 1354,
+       "at": [
+        1,
+        0.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "monthly payment",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Here's the surprise. Only eighty-three pounds of that gap is the higher rate. Three hundred and sixty-one pounds is simply the bigger loan."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 620,
+     "w": 300,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "chart",
+       "label": "rate: £83",
+       "at": [
+        1,
+        0.2
+       ],
+       "lit": true
+      },
+      {
+       "icon": "house",
+       "label": "loan size: £361",
+       "at": [
+        1,
+        1.8
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "dings": [
+    [
+     1,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In the first two years alone, buyer one pays nine thousand and forty-one pounds more interest."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "extra interest · first 2 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 9041,
+     "dur": 1.6,
+     "c": "red"
+    },
+    {
+     "k": "coins",
+     "at": 0.8,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 700,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A small deposit can get you in sooner, and that can be worth it. Just know the real cost is the size of the loan, not only the rate."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "LOAN SIZE MATTERS",
+     "x": 540,
+     "y": 380,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.5,
+      "dur": 3.6
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.5,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would you buy now with five percent, or wait and save twenty-five?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "buy now or wait?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}
