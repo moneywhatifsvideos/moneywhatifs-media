@@ -1,0 +1,520 @@
+{
+ "slug": "TheMoneyWhatIfs_G47_lifelong_learning_loan",
+ "title": "What If You Borrowed the Full £39,160 Student Loan? 🎓💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "gov.uk: Lifelong Learning Entitlement, courses from 1 Jan 2027, Plan 5 (9% above £25,000, written off after 40 years). Interest is RPI-linked; current rate 4.1% (gov.uk, Dec 2026); assumes the full amount is borrowed. Salary: ONS median full-time 2025 (£39,300), held flat. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "BORROW £39,160",
+    "size": 100
+   },
+   {
+    "text": "THE DEBT STILL GROWS",
+    "c": "gold",
+    "size": 90
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "From January, adults can borrow up to thirty-nine thousand, one hundred and sixty pounds for courses. Here's the catch."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "NEW FROM 1 JANUARY",
+     "x": 540,
+     "y": 360,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 39160,
+     "to": 39160,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "lifelong learning entitlement",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 960,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It's called the Lifelong Learning Entitlement. It covers about four years of tuition, and you can use it across your working life."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "gov.uk · courses from 1 jan 2027",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 320,
+     "y": 1150,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "hat": "grad",
+     "c": "gold"
+    },
+    {
+     "k": "cards",
+     "y": 620,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "clock",
+       "label": "adults",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "4 years' fees",
+       "at": [
+        0,
+        2.2
+       ],
+       "lit": true
+      },
+      {
+       "icon": "arrow_up",
+       "label": "new skills",
+       "at": [
+        0,
+        3.6
+       ],
+       "lit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "You repay nine percent of everything you earn above twenty-five thousand pounds a year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "plan 5 repayments",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 9,
+     "dur": 1.4
+    },
+    {
+     "k": "pill",
+     "text": "of pay above £25,000",
+     "x": 540,
+     "y": 640,
+     "at": 0.8,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 1.0,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On the typical full-time salary of thirty-nine thousand, three hundred pounds, that's one hundred and seven pounds a month."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ons · median full-time pay, 2025",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 120,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 39300,
+     "dur": 1.2,
+     "c": "white"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 720,
+     "size": 150,
+     "at": [
+      0,
+      3.0
+     ],
+     "prefix": "£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 107,
+     "dur": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But interest is linked to R P I. Right now it's four point one percent. On the full loan, that's one thousand six hundred and six pounds a year."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "you repay",
+       "value": 1287,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white",
+       "sub": "a year"
+      },
+      {
+       "label": "interest",
+       "value": 1606,
+       "at": [
+        0,
+        4.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red",
+       "sub": "a year"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "gov.uk · current rate 4.1%",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So if your pay stayed flat, the debt would still grow by about three hundred and nineteen pounds in the first year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "debt after year 1",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "+£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 319,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 0.9,
+     "c": "red"
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "shrug",
+     "at": 0
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? After forty years, whatever's left is written off. So for many people, it behaves less like a normal loan and more like a share of future pay."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "WRITTEN OFF",
+       "size": 70,
+       "c": "gold"
+      },
+      {
+       "text": "AFTER 40 YEARS",
+       "size": 54
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "grid",
+     "rows": 4,
+     "cols": 10,
+     "fill": [
+      [
+       0.8,
+       40,
+       3.5
+      ]
+     ],
+     "y": 900,
+     "cell": 62,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "40 years of repayments"
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Earn more, and you pay it off faster. Earn less than twenty-five thousand, and you pay nothing at all that year."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "£25k",
+       "value": 0,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "£39.3k",
+       "value": 1287,
+       "at": [
+        0,
+        1.6
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0
+      },
+      {
+       "label": "£50k",
+       "value": 2250,
+       "at": [
+        0,
+        2.8
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "repayments a year",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would you borrow to retrain in your thirties or forties? What would you study?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what would you study?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

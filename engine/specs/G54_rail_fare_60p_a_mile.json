@@ -1,0 +1,488 @@
+{
+ "slug": "TheMoneyWhatIfs_G54_rail_fare_60p_a_mile",
+ "title": "60p a Mile: Train Fares Are Getting a Cap 🚆",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "gov.uk, 17 Dec 2026: 60p-a-mile cap on long-distance anytime tickets from day one of Great British Railways. Example distances are illustrations. ONS RPI rail fares index (DOCW) vs RPI all items, 1987-2025.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "TRAIN FARE CAP",
+    "size": 104
+   },
+   {
+    "text": "60p A MILE",
+    "c": "gold",
+    "size": 140
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "A last-minute anytime single from Brighton to Manchester will get ninety-seven pounds cheaper, the government says."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "BRIGHTON TO MANCHESTER",
+     "x": 540,
+     "y": 360,
+     "size": 70,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 160,
+     "at": 0,
+     "prefix": "-£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 97,
+     "to": 97,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "anytime single",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 540,
+     "y": 960,
+     "s": 2.2,
+     "pop": true,
+     "at": 0,
+     "c": "green"
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Since nineteen eighty-seven, rail fares are five point four times higher. Prices overall? About four times."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "rail fares",
+       "value": 5.38,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "x",
+       "suffix": "",
+       "dec": 2,
+       "c": "red"
+      },
+      {
+       "label": "all prices",
+       "value": 3.95,
+       "at": [
+        0,
+        3.2
+       ],
+       "dur": 1.4,
+       "prefix": "x",
+       "suffix": "",
+       "dec": 2,
+       "c": "white"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "ons rpi · 1987 to 2025",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Now the government says long-distance anytime tickets will be capped at sixty pence a mile."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "gov.uk · 17 december 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 180,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "p",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 60,
+     "dur": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "per mile",
+     "x": 540,
+     "y": 700,
+     "at": 0.9,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It starts from day one of Great British Railways next year, even if you book at the last minute."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "FROM DAY ONE",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "OF GREAT BRITISH RAILWAYS",
+       "size": 48
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 850,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1200,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Simple maths. A one hundred mile long-distance anytime ticket would be capped at sixty pounds. Two hundred miles, one hundred and twenty."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 120,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 60,
+     "dur": 1.0,
+     "c": "white",
+     "label": "100 miles max"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 740,
+     "size": 130,
+     "at": [
+      0,
+      3.2
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 120,
+     "dur": 1.0,
+     "c": "gold",
+     "label": "200 miles max"
+    },
+    {
+     "k": "line",
+     "y": 1000,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 200,
+     "y": 1180,
+     "s": 0.7,
+     "pose": "stand",
+     "at": 0,
+     "move": {
+      "at": 0.5,
+      "dur": 5.0,
+      "to": [
+       880,
+       1180
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Oxford to Newcastle falls by fifty-four pounds. And a London to Bristol anytime ticket halves in price."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 620,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "coin",
+       "label": "-£54",
+       "at": 0.4,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "half price",
+       "at": [
+        0,
+        3.2
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "caps",
+     "text": "examples from gov.uk",
+     "x": 540,
+     "y": 420,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? It's the walk-up anytime fares on long journeys that get capped. Not every ticket. Cheap advance fares might already be under the cap."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "long-distance anytime",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "question",
+       "label": "other tickets",
+       "at": [
+        0,
+        2.6
+       ],
+       "lit": true
+      },
+      {
+       "icon": "card",
+       "label": "advance fares",
+       "at": [
+        0,
+        4.0
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The government says five million journeys a year will get cheaper. Check the fare for your route when the cap starts. And if you can book ahead, advance fares may be cheaper still."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "5 MILLION JOURNEYS",
+     "x": 540,
+     "y": 380,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.5
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.5,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's the most you've ever paid for a train ticket? Where were you going?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "most you've ever paid?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

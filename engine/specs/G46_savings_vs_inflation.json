@@ -1,0 +1,554 @@
+{
+ "slug": "TheMoneyWhatIfs_G46_savings_vs_inflation",
+ "title": "What If Your Savings Earn 2.72% and Prices Rise 4%? 🏦📉",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Moneyfacts average easy access rate 2.72% (17 Dec 2026). ONS CPI 3.6% (Nov 2026). Bank of England forecast, 17 Dec 2026. Illustration on £10,000. Not financial advice.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "YOUR SAVINGS ARE",
+    "size": 92
+   },
+   {
+    "text": "SHRINKING",
+    "c": "gold",
+    "size": 130
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "At today's average rate, ten thousand pounds earns two hundred and seventy-two pounds in a year. You're still eighty-five pounds poorer."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "+£272 INTEREST",
+     "x": 540,
+     "y": 380,
+     "size": 86,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 150,
+     "at": 0,
+     "prefix": "-£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 85,
+     "to": 85,
+     "dur": 0,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "poorer, in real terms",
+     "x": 540,
+     "y": 730,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "bank",
+     "x": 540,
+     "y": 960,
+     "s": 2.3,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average easy access account pays two point seven two percent, according to Moneyfacts."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "moneyfacts · 17 december 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 2.72,
+     "dur": 1.4
+    },
+    {
+     "k": "pill",
+     "text": "average easy access",
+     "x": 540,
+     "y": 700,
+     "at": 1.0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1200,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Put ten thousand pounds in, and a year later you've got ten thousand, two hundred and seventy-two."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£10,000 SAVED",
+       "size": 64,
+       "c": "gold"
+      },
+      {
+       "text": "EASY ACCESS · 1 YEAR",
+       "size": 50
+      }
+     ],
+     "y": 470,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 820,
+     "size": 130,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 10000,
+     "to": 10272,
+     "dur": 1.6
+    },
+    {
+     "k": "coins",
+     "at": 1.2,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 900,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But prices are rising three point six percent a year. To keep up, you'd need three hundred and sixty pounds."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "interest",
+       "value": 272,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "to keep up",
+       "value": 360,
+       "at": [
+        0,
+        3.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "ons · inflation, november 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So your ten thousand pounds buys what nine thousand, nine hundred and fifteen pounds bought a year ago."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "what it really buys",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 10000,
+     "to": 9915,
+     "dur": 2.0,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "shrug",
+     "at": 0
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And the Bank of England expects inflation to rise to around four percent by the middle of next year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "bank of england · 17 dec 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.6,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 3.6,
+     "to": 4.0,
+     "dur": 2.0,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "around 4% by mid-2027",
+     "x": 540,
+     "y": 700,
+     "at": [
+      0,
+      3.2
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "arrow_up",
+     "x": 540,
+     "y": 920,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.4,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "At four percent, the same account loses you one hundred and twenty-three pounds of spending power in a year."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "AT 4% INFLATION",
+     "x": 540,
+     "y": 380,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 580,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "-£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 123,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.6,
+       10,
+       2.8
+      ]
+     ],
+     "y": 960,
+     "cell": 110,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red",
+     "label": "every £1 shrinks"
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Your balance goes up every single month. That's what makes it so easy to miss."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 680,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "chart",
+       "label": "balance up",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         1.6
+        ]
+       }
+      },
+      {
+       "icon": "pound",
+       "label": "prices up more",
+       "at": [
+        0,
+        2.4
+       ],
+       "lit": true
+      },
+      {
+       "icon": "bag",
+       "label": "buys less",
+       "at": [
+        0,
+        3.2
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         3.8
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So check what your account actually pays, and compare it with inflation, not with zero. A better rate might not beat prices, but it loses less."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "RATE vs INFLATION",
+     "x": 540,
+     "y": 380,
+     "size": 84,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.5,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What rate is your easy access account paying right now? Have a look."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what rate do you get?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "slug": "TheMoneyWhatIfs_G53_tv_licence_to_150_levy",
+ "title": "No TV? From 2028 You May Still Pay £150 for the BBC 📺💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "gov.uk, 16 Dec 2026: £150 National Media Licence (£12.50 a month), £100 basic tier under consultation, new BBC Charter from 1 Jan 2028; TV licence £180 from 1 Apr 2026. Details may change.",
+ "thumbnail": {
+  "scene": 3,
+  "lines": [
+   {
+    "text": "TV LICENCE TO END",
+    "size": 96
+   },
+   {
+    "text": "£150 FOR MOST HOMES",
+    "c": "gold",
+    "size": 96
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Don't own a TV? From twenty twenty-eight, you might pay for the BBC anyway. One hundred and fifty pounds."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "NO TV? STILL PAY?",
+     "x": 540,
+     "y": 360,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "/yr",
+     "dec": 0,
+     "maxw": 900,
+     "from": 150,
+     "to": 150,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "national media licence",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "phone",
+     "x": 540,
+     "y": 960,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Right now, the TV licence costs one hundred and eighty pounds a year. About four in five households pay it."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "gov.uk · from 1 april 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 180,
+     "dur": 1.4,
+     "c": "white"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.7,
+     "hero": 4,
+     "at": 0
+    },
+    {
+     "k": "pill",
+     "text": "80% of households",
+     "x": 540,
+     "y": 720,
+     "at": [
+      0,
+      2.6
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The government's new plan replaces it with a household charge called the National Media Licence."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "NATIONAL MEDIA LICENCE",
+       "size": 58,
+       "c": "gold"
+      },
+      {
+       "text": "WITH THE NEW BBC CHARTER",
+       "size": 48
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 850,
+     "s": 2.2,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "point",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The standard charge is one hundred and fifty pounds. That's twelve pounds fifty a month, or forty-one pence a day."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "standard charge",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 150,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "cards",
+     "y": 860,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "pound",
+       "label": "£12.50 a month",
+       "at": [
+        0,
+        2.0
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "41p a day",
+       "at": [
+        0,
+        3.4
+       ],
+       "lit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So the twenty-three million homes paying today save at least thirty pounds a year."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "tv licence",
+       "value": 180,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "new charge",
+       "value": 150,
+       "at": [
+        0,
+        2.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "23 million payers",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "There's also a cheaper basic tier of one hundred pounds. Who qualifies is still out for consultation, including under twenty-fives."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "basic tier",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 100,
+     "dur": 1.2,
+     "c": "white"
+    },
+    {
+     "k": "pill",
+     "text": "who qualifies: consultation",
+     "x": 540,
+     "y": 700,
+     "at": [
+      0,
+      2.6
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? A cut for most people means a new bill for others. If you only watch Netflix or YouTube, never live TV or iPlayer, you could pay for the first time."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "payers: -£30",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         2.0
+        ]
+       }
+      },
+      {
+       "icon": "phone",
+       "label": "streamers",
+       "at": [
+        0,
+        3.4
+       ],
+       "lit": true
+      },
+      {
+       "icon": "pound",
+       "label": "new bill",
+       "at": [
+        0,
+        4.6
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         5.2
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Existing concessions stay, and the details aren't final yet. Until the new system starts, the current TV licence carries on."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "NOT FINAL YET",
+     "x": 540,
+     "y": 380,
+     "size": 96,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.5
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Do you pay the TV licence now? Would you pay one hundred and fifty pounds for the BBC?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "would you pay £150?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

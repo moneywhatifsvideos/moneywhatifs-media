@@ -1,0 +1,529 @@
+{
+ "slug": "TheMoneyWhatIfs_G55_boxing_day_sale_trap",
+ "title": "50% Off Doesn't Mean You Saved 50% 🛍️",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Barclays, Boxing Day 2025: shoppers planned to spend £253 each (reported 26 Dec 2025; no 2026 forecast found). Coat example is an illustration.",
+ "thumbnail": {
+  "scene": 2,
+  "lines": [
+   {
+    "text": "50% OFF?",
+    "size": 130
+   },
+   {
+    "text": "YOU SPENT 50%",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Fifty percent off doesn't mean you saved fifty percent. It means you spent fifty percent."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "50% OFF",
+     "x": 540,
+     "y": 380,
+     "size": 140,
+     "at": 0
+    },
+    {
+     "k": "pill",
+     "text": "of £150",
+     "x": 540,
+     "y": 560,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 110,
+     "at": 0,
+     "prefix": "YOU SPENT £",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 75,
+     "to": 75,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 1020,
+     "s": 2.0,
+     "pop": true,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Here's a coat. It was one hundred and fifty pounds. On Boxing Day, it's seventy-five."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 120,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 150,
+     "dur": 1.0,
+     "c": "white",
+     "label": "was"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 740,
+     "size": 140,
+     "at": [
+      0,
+      2.6
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 75,
+     "dur": 1.0,
+     "c": "gold",
+     "label": "now"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Your brain files that as seventy-five pounds saved. Your bank account files it as seventy-five pounds gone."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "'saved'",
+       "value": 75,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "green"
+      },
+      {
+       "label": "spent",
+       "value": 75,
+       "at": [
+        0,
+        2.6
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "same £75",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "You only saved money if you were definitely going to buy that coat anyway, at full price."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "needed it",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         1.8
+        ]
+       }
+      },
+      {
+       "icon": "question",
+       "label": "wanted it",
+       "at": [
+        0,
+        2.8
+       ],
+       "lit": true
+      },
+      {
+       "icon": "cross",
+       "label": "saw a sign",
+       "at": [
+        0,
+        3.8
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         4.4
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "line",
+     "y": 1150,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Last Boxing Day, shoppers planned to spend two hundred and fifty-three pounds each, according to Barclays."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "barclays · boxing day 2025",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 253,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "crowd",
+     "n": 7,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 3,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Do that every year for ten years, and that's two thousand five hundred and thirty pounds of bargains."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 2,
+     "cols": 5,
+     "fill": [
+      [
+       0.3,
+       10,
+       3.0
+      ]
+     ],
+     "y": 760,
+     "cell": 130,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "10 boxing days"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1180,
+     "size": 110,
+     "at": [
+      0,
+      3.4
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 2530,
+     "dur": 1.4,
+     "c": "red"
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Shops don't make money when you save. They make money when you spend. The red sign is there to make spending feel like saving."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "SPENDING",
+       "size": 70,
+       "c": "red"
+      },
+      {
+       "text": "DRESSED AS SAVING",
+       "size": 56
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 820,
+     "y": 820,
+     "s": 1.4,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ]
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So try one rule. Write the list before the sales start. If it wasn't on the list, the discount doesn't count. Anything else, sleep on it for a day."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "LIST FIRST",
+     "x": 540,
+     "y": 380,
+     "size": 110,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 7,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 3.5
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.4,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "A bargain you didn't need is still just shopping. With a discount."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "A BARGAIN YOU",
+     "x": 540,
+     "y": 520,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "DIDN'T NEED",
+     "x": 540,
+     "y": 640,
+     "size": 110,
+     "at": [
+      0,
+      1.2
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "text",
+     "text": "IS STILL SHOPPING",
+     "x": 540,
+     "y": 760,
+     "size": 80,
+     "at": [
+      0,
+      2.4
+     ]
+    },
+    {
+     "k": "line",
+     "y": 900,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "What's the best Boxing Day bargain you've ever got? And did you actually use it?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "did you actually use it?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "slug": "TheMoneyWhatIfs_G58_the_january_you",
+ "title": "It's Not the 25th That Hurts. It's January 💳",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Confused.com / OnePoll, 2,000 UK adults, 29 Dec 2025-2 Jan 2026 (published 14 Jan 2026). PwC: £428 per adult, Christmas 2026 (7 Dec 2026).",
+ "thumbnail": {
+  "scene": 1,
+  "lines": [
+   {
+    "text": "THE JANUARY YOU",
+    "size": 104
+   },
+   {
+    "text": "55% IN DEBT",
+    "c": "gold",
+    "size": 130
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Christmas Day doesn't hurt. January does. Last year, more than half of us started it in debt."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "THE JANUARY YOU",
+     "x": 540,
+     "y": 380,
+     "size": 96,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 600,
+     "size": 170,
+     "at": 0,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 55,
+     "to": 55,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "in debt after christmas",
+     "x": 540,
+     "y": 760,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 1000,
+     "s": 2.2,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In a survey for Confused dot com, fifty-five percent of Brits said they were in debt in the new year because of Christmas."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "confused.com · january 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "grid",
+     "rows": 10,
+     "cols": 10,
+     "fill": [
+      [
+       0.5,
+       55,
+       3.0
+      ]
+     ],
+     "y": 800,
+     "cell": 44,
+     "mark": "cross",
+     "at": 0,
+     "solid": false,
+     "mc": "red",
+     "label": "55 in every 100"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "And twenty-nine percent thought it would take more than a month to recover."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 29,
+     "dur": 1.2,
+     "c": "red"
+    },
+    {
+     "k": "pill",
+     "text": "over a month to recover",
+     "x": 540,
+     "y": 640,
+     "at": 0.8,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 880,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.2
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "shrug",
+     "at": 0
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "This year, PwC expects the average adult to spend four hundred and twenty-eight pounds on Christmas."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "pwc · christmas 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 428,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "crowd",
+     "n": 7,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 3,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Here's the thing. Christmas isn't a surprise. It lands on the same date every single year. And every year, January acts surprised."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "25 DECEMBER",
+       "size": 74,
+       "c": "gold"
+      },
+      {
+       "text": "EVERY. SINGLE. YEAR.",
+       "size": 54
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Four hundred and twenty-eight pounds divided by twelve is thirty-five pounds sixty-seven a month. About eight pounds a week."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "in one go",
+       "value": 428,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      },
+      {
+       "label": "a month",
+       "value": 35.67,
+       "at": [
+        0,
+        2.6
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "same christmas",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? The cheapest Christmas isn't the one where you spend less. It's the one you've already paid for by December."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "card",
+       "label": "on credit",
+       "at": 0.3,
+       "lit": true,
+       "mark": {
+        "kind": "cross",
+        "at": [
+         0,
+         2.0
+        ]
+       }
+      },
+      {
+       "icon": "coin",
+       "label": "saved ahead",
+       "at": [
+        0,
+        3.0
+       ],
+       "lit": true,
+       "mark": {
+        "kind": "check",
+        "at": [
+         0,
+         4.0
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "k": "coins",
+     "at": 4.2,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 900,
+     "y1": 1180
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So start a Christmas pot in January. Small, boring, automatic. Future you will open it like a present."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "START IN JANUARY",
+     "x": 540,
+     "y": 380,
+     "size": 86,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.5,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Christmas is on the same date every year. Your budget can be too."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAME DATE",
+     "x": 540,
+     "y": 520,
+     "size": 110,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "EVERY YEAR",
+     "x": 540,
+     "y": 660,
+     "size": 110,
+     "at": [
+      0,
+      1.2
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 900,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "How long does it take you to recover from Christmas? Be honest."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how long to recover?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

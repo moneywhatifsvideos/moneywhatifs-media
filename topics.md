@@ -91,3 +91,28 @@
 | G45 | 4 money numbers for 2027 (£2,166, £13.21, 24%, £3,000) | Trending · Money mindset | 20 Dec |
 | D17 | Public sector net debt 1993–2026 (26.7% to 95.8% of GDP; £3,058bn) | data: line race | 20 Dec |
 | G38 | Savings tax 24% from April 2027 (£50k at 4.59%: £311 tax; ISA cuts it to ~£90) | What If | 20 Dec |
+
+## Week of 21–27 Dec 2026 (made 20 Dec 2026)
+| # | Topic | Type | Posted |
+|---|---|---|---|
+| D21 | Train fares vs RPI 1987–2025 (x5.38 vs x3.95; £100 → £543 vs £424 by Nov 2026) | data: line race | 21 Dec |
+| G46 | Savings 2.72% vs 3.6% inflation (£10k: -£85 real; -£123 at 4%) | What If | 21 Dec |
+| G53 | TV licence £180 → £150 National Media Licence from 2028 (£100 basic tier) | Trending | 21 Dec |
+| G47 | Lifelong Learning Entitlement £39,160 (9% over £25k; 4.1% interest outruns repayments on median pay) | What If | 22 Dec |
+| G54 | 60p-a-mile rail fare cap (Brighton–Manchester -£97) | Trending | 22 Dec |
+| D22 | Pay by broad sector 2000–2025 (finance & business £1,022/wk vs distribution & hospitality £510) | data: bar race | 22 Dec |
+| G55 | 50% off means you spent 50% (Boxing Day; Barclays £253 in 2025) | Trending · Money mindset | 23 Dec |
+| D23 | CPI rents vs all prices 1988–2025 (x4.04 vs x2.79) | data: line race | 23 Dec |
+| G48 | Twins save 8.8% vs 20% (£155,467 apart after 30 years) | What If (money truth) | 23 Dec |
+| D24 | Christmas prices since 1996 (TVs £100 → £12, toys £64, sweets £273; quality-adjusted CPI) | data: bar race | 24 Dec |
+| G49 | One extra hour a week at £13.21 (£495/yr after tax; £6,069 in 10 years) | What If | 24 Dec |
+| G56 | 75 million unwanted Christmas presents (46%; 17% worth £100+) | Trending | 24 Dec |
+| G50 | 1p-a-day challenge 2027 (£667.95; do it backwards) | What If | 25 Dec |
+| G57 | You're not behind: a home costs 7.6x typical pay (ONS 2025) | Trending · Money mindset | 25 Dec |
+| D25 | Shopping basket 1987–2024 (loaf 44p → 140p; food rose less than RPI; cigarettes x11) | data: line race | 25 Dec |
+| G58 | The January you (55% in debt after Christmas; £428 = £35.67 a month) | Trending · Money mindset | 26 Dec |
+| D26 | What got most expensive since 1988 (education x11.7; clothes x0.6) | data: bar race | 26 Dec |
+| G51 | 2-year vs 5-year fix (5.97% vs 5.98%; ±£4–6k bet on 2029) | What If | 26 Dec |
+| D27 | Public vs private regular pay 2000–2026 (£756 vs £699 a week) | data: line race | 27 Dec |
+| G52 | Christmas £428 on a 36% card at £25/month (23 months, £145 interest) | What If | 27 Dec |
+| G59 | £100 Household Energy Payment from 4 Jan (bands A–D, England) | Trending | 27 Dec |

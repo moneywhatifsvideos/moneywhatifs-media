@@ -1,0 +1,485 @@
+{
+ "slug": "TheMoneyWhatIfs_G50_penny_a_day_2027",
+ "title": "What If You Saved 1p on 1 January, 2p on the 2nd...? 🪙",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Maths: 1p on day 1 rising by 1p a day for 365 days in 2027 (not a leap year). Savings challenge illustration.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "1p A DAY CHALLENGE",
+    "size": 96
+   },
+   {
+    "text": "£667.95",
+    "c": "gold",
+    "size": 140
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Save one penny on the first of January, two pence on the second, and keep going. By New Year's Eve you've got six hundred and sixty-seven pounds ninety-five."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "1p, 2p, 3p...",
+     "x": 540,
+     "y": 360,
+     "size": 96,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 150,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 667.95,
+     "to": 667.95,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "by 31 december 2027",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "coin",
+     "x": 540,
+     "y": 960,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It's the one penny a day challenge. Every day, you save one penny more than the day before."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 620,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "coin",
+       "label": "day 1: 1p",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "coin",
+       "label": "day 2: 2p",
+       "at": [
+        0,
+        1.6
+       ],
+       "lit": true
+      },
+      {
+       "icon": "coin",
+       "label": "day 3: 3p",
+       "at": [
+        0,
+        2.6
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "January is painless. The whole month costs you four pounds ninety-six."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "all of january",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 4.96,
+     "dur": 1.2
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "By day one hundred, you're putting in a pound a day. Halfway through the year, you've saved one hundred and sixty-four pounds seventy-one."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 440,
+     "size": 120,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "/day",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 1,
+     "dur": 0.8,
+     "c": "white",
+     "label": "day 100"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 740,
+     "size": 130,
+     "at": [
+      0,
+      4.2
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 164.71,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "saved by 30 june"
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But here's the problem. The second half of the year costs five hundred and three pounds twenty-four."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "jan-jun",
+       "value": 164.71,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "white"
+      },
+      {
+       "label": "jul-dec",
+       "value": 503.24,
+       "at": [
+        0,
+        2.4
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 2,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "saved in each half",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "December alone is one hundred and eight pounds fifty. Three pounds sixty-five on the last day. Right after Christmas shopping."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "all of december",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 108.5,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "shrug",
+     "at": 0
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Do it backwards. Start with three sixty-five on the first of January, and finish on one penny in December."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "START AT £3.65",
+       "size": 66,
+       "c": "gold"
+      },
+      {
+       "text": "END ON 1p",
+       "size": 56
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "curve",
+     "ys": [
+      365,
+      320,
+      275,
+      230,
+      185,
+      140,
+      95,
+      50,
+      5
+     ],
+     "at": 0.8,
+     "dur": 3.0,
+     "box": [
+      130,
+      700,
+      950,
+      1180
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "jan"
+      ],
+      [
+       1,
+       "dec"
+      ]
+     ],
+     "c": "gold"
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Same six hundred and sixty-seven pounds ninety-five. But the hardest month is January, when you're most motivated, and December is almost free."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAME £667.95",
+     "x": 540,
+     "y": 380,
+     "size": 90,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.8,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Would you do it forwards or backwards? And what would you spend the six hundred and sixty-eight pounds on?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "forwards or backwards?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "slug": "TheMoneyWhatIfs_G51_fix_2_or_5_years",
+ "title": "What If You Fixed for 5 Years Instead of 2? 🏠🎲",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Moneyfacts average fixes, start of Dec 2026: 2-year 5.97%, 5-year 5.98%. Illustration: £200,000 repayment mortgage over 25 years; remortgage rates after 2 years of 4.5% or 7% are examples, not forecasts. Fees ignored. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "2-YEAR OR 5-YEAR FIX?",
+    "size": 88
+   },
+   {
+    "text": "A £10,000 BET",
+    "c": "gold",
+    "size": 120
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "The two-year fix and the five-year fix cost almost exactly the same today. So why is this one of the biggest money bets you'll make?"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "5.97% vs 5.98%",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "average 2-year vs 5-year fix",
+     "x": 540,
+     "y": 540,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 820,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 820,
+     "y": 640,
+     "s": 1.2,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 1100,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "According to Moneyfacts, the average two-year fix is five point nine seven percent. The five-year is five point nine eight."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "moneyfacts · december 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 130,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 5.97,
+     "dur": 1.2,
+     "c": "white",
+     "label": "2-year"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 130,
+     "at": [
+      0,
+      3.2
+     ],
+     "prefix": "",
+     "suffix": "%",
+     "dec": 2,
+     "maxw": 900,
+     "from": 0,
+     "to": 5.98,
+     "dur": 1.2,
+     "c": "gold",
+     "label": "5-year"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.8,
+     "pose": "stand",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "On a two hundred thousand pound mortgage over twenty-five years, that's about one thousand two hundred and eighty-five pounds a month either way."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£200,000 MORTGAGE",
+       "size": 62,
+       "c": "gold"
+      },
+      {
+       "text": "25 YEARS · REPAYMENT",
+       "size": 50
+      }
+     ],
+     "y": 460,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 800,
+     "size": 130,
+     "at": [
+      0,
+      3.2
+     ],
+     "prefix": "£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 1285,
+     "dur": 1.4
+    },
+    {
+     "k": "crowd",
+     "n": 3,
+     "x0": 340,
+     "x1": 740,
+     "y": 1220,
+     "s": 0.7,
+     "hero": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The difference is what happens in twenty twenty-nine, when the two-year deal ends and you owe about one hundred and ninety-two thousand, six hundred."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "owed after 2 years",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 140,
+     "at": 0.4,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 200000,
+     "to": 192628,
+     "dur": 1.8,
+     "c": "white"
+    },
+    {
+     "k": "grid",
+     "rows": 1,
+     "cols": 5,
+     "fill": [
+      [
+       0.6,
+       2,
+       1.5
+      ]
+     ],
+     "y": 860,
+     "cell": 120,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "2 of 5 years"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "If rates have fallen to four and a half percent, you'd pay one thousand one hundred and twenty-two a month. Nearly six thousand pounds less over the next three years."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "5-year fix",
+       "value": 1286,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "refix at 4.5%",
+       "value": 1122,
+       "at": [
+        0,
+        3.0
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "green"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "monthly payment, years 3 to 5",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "But if rates have climbed to seven percent, it's one thousand four hundred and six. Four thousand, three hundred pounds more."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "5-year fix",
+       "value": 1286,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "refix at 7%",
+       "value": 1406,
+       "at": [
+        0,
+        2.6
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "monthly payment, years 3 to 5",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Today the price is the same, so you're not choosing a rate. You're choosing whether to bet on twenty twenty-nine, or pay for certainty."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "chart",
+       "label": "2 years: a bet",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "5 years: certainty",
+       "at": [
+        0,
+        3.0
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "fees + early exit",
+       "at": [
+        0,
+        5.0
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Check the fees and early repayment charges too, and ask yourself one thing: could you cope if your payment jumped by a hundred and twenty pounds a month?"
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "COULD YOU COPE?",
+     "x": 540,
+     "y": 380,
+     "size": 96,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.6,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Two-year fix or five-year fix? What did you go for, and why?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "2 years or 5?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

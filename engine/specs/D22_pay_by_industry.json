@@ -1,0 +1,425 @@
+{
+ "slug": "TheMoneyWhatIfs_D22_pay_by_industry",
+ "kind": "data",
+ "light": true,
+ "footnote_y": 1640,
+ "title": "Which Sector Pays the Most in Britain? 💼💷",
+ "banner": {
+  "text": "Which Sector Pays the Most in Britain?",
+  "highlight": "Pays the Most"
+ },
+ "footnote": "ONS AWE total pay, GB, £/wk, SA. *Excl. fin. services. Annual avgs 2000-25; end pages Oct 2026.",
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "WHICH SECTOR",
+    "color": "white"
+   },
+   {
+    "text": "PAYS MOST?",
+    "color": "yellow",
+    "size": 150
+   },
+   {
+    "text": "2000 TO 2025",
+    "color": "grey",
+    "size": 90
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "bar_race2",
+   "years": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "items_data": [
+    {
+     "name": "Finance & business services",
+     "label": "Finance & business services",
+     "values": [
+      380,
+      407,
+      413,
+      423,
+      447,
+      474,
+      506,
+      531,
+      556,
+      541,
+      565,
+      596,
+      596,
+      598,
+      599,
+      616,
+      630,
+      646,
+      662,
+      690,
+      708,
+      774,
+      827,
+      892,
+      944,
+      972
+     ],
+     "color": [
+      130,
+      60,
+      200
+     ]
+    },
+    {
+     "name": "Construction",
+     "label": "Construction",
+     "values": [
+      370,
+      398,
+      409,
+      427,
+      439,
+      452,
+      480,
+      511,
+      520,
+      525,
+      525,
+      534,
+      538,
+      535,
+      541,
+      554,
+      582,
+      590,
+      617,
+      646,
+      630,
+      668,
+      709,
+      742,
+      775,
+      810
+     ],
+     "color": [
+      245,
+      110,
+      30
+     ]
+    },
+    {
+     "name": "Manufacturing",
+     "label": "Manufacturing",
+     "values": [
+      364,
+      377,
+      391,
+      405,
+      424,
+      440,
+      457,
+      475,
+      490,
+      496,
+      515,
+      522,
+      532,
+      544,
+      555,
+      563,
+      576,
+      587,
+      601,
+      615,
+      614,
+      638,
+      669,
+      716,
+      760,
+      797
+     ],
+     "color": [
+      40,
+      80,
+      220
+     ]
+    },
+    {
+     "name": "GB average",
+     "label": "GB average",
+     "values": [
+      313,
+      329,
+      339,
+      350,
+      365,
+      382,
+      400,
+      420,
+      434,
+      434,
+      444,
+      455,
+      461,
+      466,
+      471,
+      482,
+      494,
+      505,
+      520,
+      538,
+      547,
+      580,
+      616,
+      659,
+      694,
+      728
+     ],
+     "color": [
+      30,
+      30,
+      40
+     ]
+    },
+    {
+     "name": "Public sector*",
+     "label": "Public sector*",
+     "values": [
+      314,
+      329,
+      342,
+      359,
+      374,
+      394,
+      408,
+      421,
+      436,
+      448,
+      459,
+      467,
+      476,
+      479,
+      486,
+      492,
+      500,
+      508,
+      521,
+      538,
+      560,
+      579,
+      594,
+      640,
+      666,
+      710
+     ],
+     "color": [
+      40,
+      160,
+      80
+     ]
+    },
+    {
+     "name": "Distribution & hospitality",
+     "label": "Distribution & hospitality",
+     "values": [
+      212,
+      220,
+      229,
+      234,
+      242,
+      252,
+      260,
+      276,
+      283,
+      286,
+      292,
+      296,
+      304,
+      311,
+      315,
+      328,
+      336,
+      343,
+      353,
+      360,
+      360,
+      383,
+      414,
+      435,
+      459,
+      487
+     ],
+     "color": [
+      225,
+      40,
+      70
+     ]
+    }
+   ],
+   "prefix": "£",
+   "suffix": "",
+   "decimals": 0,
+   "spy": 1.5,
+   "lead": 0.5,
+   "tail": 25.6,
+   "top": 420,
+   "row": 150,
+   "year_y": 1530,
+   "subtitle": "Average weekly pay",
+   "after": [
+    {
+     "at": 38.4,
+     "y": 640,
+     "items": [
+      {
+       "text": "TOP, OCTOBER 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "FINANCE & BUSINESS SERVICES",
+       "color": "yellow",
+       "size": 62
+      },
+      {
+       "text": "£1,022 A WEEK",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 42.6,
+     "y": 640,
+     "items": [
+      {
+       "text": "BOTTOM: DISTRIBUTION,",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£510",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "HOTELS & RESTAURANTS, A WEEK",
+       "color": "white",
+       "size": 56
+      }
+     ]
+    },
+    {
+     "at": 46.8,
+     "y": 640,
+     "items": [
+      {
+       "text": "THE GAP IN 2000",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£168",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "A WEEK",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 51.0,
+     "y": 640,
+     "items": [
+      {
+       "text": "THE GAP, OCTOBER 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£512",
+       "color": "red",
+       "size": 110
+      },
+      {
+       "text": "ABOUT 2x THE PAY",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 55.2,
+     "y": 640,
+     "items": [
+      {
+       "text": "GB AVERAGE, OCT 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£762",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "A WEEK, BEFORE TAX",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 59.4,
+     "y": 640,
+     "items": [
+      {
+       "text": "WHAT DO YOU",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "DO FOR WORK?",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "AND IS IT ABOVE AVERAGE?",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

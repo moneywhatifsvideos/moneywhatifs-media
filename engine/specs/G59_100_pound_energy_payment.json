@@ -1,0 +1,461 @@
+{
+ "slug": "TheMoneyWhatIfs_G59_100_pound_energy_payment",
+ "title": "£100 Towards Energy From 4 January: Are You Getting It? ⚡",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "gov.uk £100 Household Energy Payment factsheet (updated 16 Dec 2026): England, council tax bands A-D, from 4 Jan 2027. Ofgem cap £1,723 to £2,166 from 1 Jan 2027.",
+ "thumbnail": {
+  "scene": 3,
+  "lines": [
+   {
+    "text": "£100 FROM 4 JANUARY",
+    "size": 96
+   },
+   {
+    "text": "ARE YOU GETTING IT?",
+    "c": "gold",
+    "size": 100
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "From the fourth of January, millions of households in England get one hundred pounds towards energy. Here's who."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "FROM 4 JANUARY",
+     "x": 540,
+     "y": 360,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 170,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 100,
+     "to": 100,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "household energy payment",
+     "x": 540,
+     "y": 740,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 980,
+     "s": 2.2,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "It's for main homes in council tax bands A to D. Over twenty million households."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 600,
+     "w": 200,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "band A",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "band B",
+       "at": 0.6,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "band C",
+       "at": 0.9,
+       "lit": true
+      },
+      {
+       "icon": "check",
+       "label": "band D",
+       "at": 1.2,
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 7,
+     "x0": 160,
+     "x1": 920,
+     "y": 1180,
+     "s": 0.6,
+     "hero": 3,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "gov.uk · england",
+     "x": 540,
+     "y": 380,
+     "at": 0,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Pay your council tax by Direct Debit? You shouldn't need to do anything. It just lands in your account."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "DIRECT DEBIT?",
+       "size": 70,
+       "c": "gold"
+      },
+      {
+       "text": "PAID AUTOMATICALLY",
+       "size": 54
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "bank",
+     "x": 540,
+     "y": 850,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "up",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Look for the reference, gov energy payment, on your bank statement."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "GOV ENERGY PAYMENT",
+     "x": 540,
+     "y": 520,
+     "size": 78,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "on your bank statement",
+     "x": 540,
+     "y": 680,
+     "at": 0.8,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "phone",
+     "x": 540,
+     "y": 920,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "If you pay another way, your council will ask for bank details. Give them by the first of March, or it goes on your council tax account instead."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "deadline for bank details",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "text",
+     "text": "1 MARCH",
+     "x": 540,
+     "y": 520,
+     "size": 130,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "icon",
+     "kind": "clock",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.4
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "c": "white"
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Bands E to H don't get it automatically, but there's a one hundred million pound fund councils can use."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "cross",
+       "label": "bands E-H",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "question",
+       "label": "£100m fund",
+       "at": [
+        0,
+        2.4
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1200,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? From the first of January, the price cap is four hundred and forty-three pounds a year higher for a typical home. So the hundred pounds covers about twenty-three percent of a year at that level."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "cap rise",
+       "value": 443,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      },
+      {
+       "label": "payment",
+       "value": 100,
+       "at": [
+        0,
+        3.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "ofgem · jan-mar 2027, annual rate",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's about seventeen days of energy for a typical home. Welcome, but not a fix. And only give bank details through your council's own website."
+   ],
+   "els": [
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": " DAYS",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 17,
+     "dur": 1.2,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.8,
+      "dur": 3.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 640,
+     "s": 1.4,
+     "pop": true,
+     "at": 2.0,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Has your council been in touch about the hundred pounds yet? What band are you in?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "what band are you in?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

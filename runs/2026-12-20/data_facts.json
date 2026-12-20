@@ -1,0 +1,126 @@
+{
+ "D21": {
+  "rail_x": 5.38,
+  "rpi_x": 3.95,
+  "faster": 28,
+  "of": 38,
+  "rise91": 10.4,
+  "rpi91": 5.9,
+  "rail09": 5.3,
+  "rpi09": -0.5,
+  "rail22": 5.5,
+  "rpi22": 11.6,
+  "nov_rail": 542.6,
+  "nov_rpi": 423.8,
+  "extra_pct": 36
+ },
+ "D22": {
+  "fin00": 380,
+  "fin25": 972,
+  "fin26": 1022,
+  "ret00": 212,
+  "ret25": 487,
+  "ret26": 510,
+  "gap00": 168,
+  "gap25": 485,
+  "gap26": 512,
+  "avg26": 762,
+  "ratio26": 2.0,
+  "fin_year26": 53144,
+  "ret_year26": 26520
+ },
+ "D23": {
+  "rent_x": 4.04,
+  "cpi_x": 2.79,
+  "faster": 26,
+  "of": 37,
+  "rent91": 11.6,
+  "rent24": 7.2,
+  "cpi24": 2.6,
+  "rent25": 5.4,
+  "cpi25": 3.4,
+  "rent_nov": 4.1,
+  "cpi_nov": 3.6,
+  "rent_now": 425.9,
+  "cpi_now": 291.3,
+  "rent25v": 404.0,
+  "cpi25v": 279.0
+ },
+ "D24": {
+  "Sweets, choc & sugar": 273,
+  "Everything (CPI)": 201,
+  "Stationery & cards*": 183,
+  "Alcohol": 157,
+  "Toys & games": 64,
+  "TVs & audio": 12,
+  "tv08": -14.0,
+  "choc23": 14.8
+ },
+ "D25": {
+  "bread": [
+   44,
+   140
+  ],
+  "milk": [
+   25.2,
+   65.1
+  ],
+  "eggs": [
+   95,
+   174
+  ],
+  "sugar": [
+   49.1,
+   116.6
+  ],
+  "cig": [
+   143,
+   1585
+  ],
+  "rpi_x": 3.79,
+  "rpi_x21": 2.99,
+  "bread_x": 3.18,
+  "milk_x": 2.58,
+  "sugar_x": 2.37,
+  "eggs_x": 1.83,
+  "cig_x": 11.08,
+  "bread_if_rpi": 167
+ },
+ "D26": {
+  "Everything (CPI)": 279,
+  "Food": 290,
+  "Alcohol & tobacco": 558,
+  "Clothes & shoes": 60,
+  "Furniture & home": 178,
+  "Health": 358,
+  "Transport": 331,
+  "Phones & post": 143,
+  "Recreation & culture": 178,
+  "Education": 1170,
+  "Eating out & hotels": 441,
+  "ed12": 71.4,
+  "ed15": 100.0
+ },
+ "D27": {
+  "pu00": 311,
+  "pr00": 293,
+  "pu26": 756,
+  "pr26": 699,
+  "gap00": 18,
+  "gap26": 57,
+  "gmax": [
+   "2012",
+   60
+  ],
+  "gmin": [
+   "2000",
+   18
+  ],
+  "pu_x": 2.28,
+  "pr_x": 2.29,
+  "pu_yr": 39312,
+  "pr_yr": 36348,
+  "pu_xn": 2.43,
+  "pr_xn": 2.39
+ }
+}

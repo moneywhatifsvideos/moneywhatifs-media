@@ -1,0 +1,314 @@
+{
+ "slug": "TheMoneyWhatIfs_D27_public_vs_private_pay",
+ "kind": "data",
+ "light": true,
+ "footnote_y": 1640,
+ "title": "Public vs Private Sector Pay Since 2000 💼",
+ "banner": {
+  "text": "Public vs Private Sector Pay",
+  "highlight": "Public vs Private"
+ },
+ "footnote": "ONS weekly regular pay, GB, SA: public (KAJ5, incl. public banks) vs private (KAJ2).",
+ "thumbnail": {
+  "lines": [
+   {
+    "text": "PUBLIC vs PRIVATE",
+    "color": "white"
+   },
+   {
+    "text": "£57 A WEEK",
+    "color": "yellow",
+    "size": 150
+   },
+   {
+    "text": "WHO'S PAID MORE?",
+    "color": "grey",
+    "size": 90
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "line_race2",
+   "x0": 2000.0,
+   "x1": 2027.0,
+   "spy": 1.6,
+   "lead": 0.5,
+   "tail": 19.6,
+   "ymin": 200,
+   "ymax": 800,
+   "yticks": [
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800
+   ],
+   "prefix": "£",
+   "suffix": "",
+   "xstep": 5,
+   "subtitle": "Average weekly pay (regular)",
+   "series": [
+    {
+     "name": "Public sector",
+     "xs": [
+      2000.5,
+      2001.5,
+      2002.5,
+      2003.5,
+      2004.5,
+      2005.5,
+      2006.5,
+      2007.5,
+      2008.5,
+      2009.5,
+      2010.5,
+      2011.5,
+      2012.5,
+      2013.5,
+      2014.5,
+      2015.5,
+      2016.5,
+      2017.5,
+      2018.5,
+      2019.5,
+      2020.5,
+      2021.5,
+      2022.5,
+      2023.5,
+      2024.5,
+      2025.5,
+      2026.792
+     ],
+     "ys": [
+      311,
+      328,
+      340,
+      357,
+      372,
+      392,
+      404,
+      418,
+      433,
+      448,
+      462,
+      472,
+      481,
+      485,
+      489,
+      494,
+      502,
+      510,
+      523,
+      540,
+      561,
+      580,
+      595,
+      633,
+      667,
+      709,
+      756
+     ],
+     "color": [
+      40,
+      160,
+      80
+     ],
+     "decimals": 0
+    },
+    {
+     "name": "Private sector",
+     "xs": [
+      2000.5,
+      2001.5,
+      2002.5,
+      2003.5,
+      2004.5,
+      2005.5,
+      2006.5,
+      2007.5,
+      2008.5,
+      2009.5,
+      2010.5,
+      2011.5,
+      2012.5,
+      2013.5,
+      2014.5,
+      2015.5,
+      2016.5,
+      2017.5,
+      2018.5,
+      2019.5,
+      2020.5,
+      2021.5,
+      2022.5,
+      2023.5,
+      2024.5,
+      2025.5,
+      2026.792
+     ],
+     "ys": [
+      293,
+      306,
+      318,
+      327,
+      338,
+      352,
+      366,
+      383,
+      397,
+      401,
+      407,
+      414,
+      421,
+      426,
+      432,
+      444,
+      455,
+      465,
+      480,
+      498,
+      506,
+      534,
+      568,
+      609,
+      643,
+      672,
+      699
+     ],
+     "color": [
+      130,
+      60,
+      200
+     ],
+     "decimals": 0
+    }
+   ],
+   "events": [
+    {
+     "x": 2000.5,
+     "y": 311,
+     "text": "2000: GAP £18",
+     "sub": "Narrowest (annual avg)",
+     "dur": 3.0
+    },
+    {
+     "x": 2012.5,
+     "y": 481,
+     "text": "2012: GAP £60",
+     "sub": "Widest gap (annual avg)",
+     "dur": 3.0
+    }
+   ],
+   "after": [
+    {
+     "at": 44.1,
+     "y": 640,
+     "items": [
+      {
+       "text": "PUBLIC SECTOR, OCT 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£756",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "A WEEK",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 47.9,
+     "y": 640,
+     "items": [
+      {
+       "text": "PRIVATE SECTOR, OCT 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "£699",
+       "color": "white",
+       "size": 110
+      },
+      {
+       "text": "A WEEK",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 51.7,
+     "y": 640,
+     "items": [
+      {
+       "text": "2000 TO OCT 2026",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "x2.43 vs x2.39",
+       "color": "yellow",
+       "size": 100
+      },
+      {
+       "text": "PUBLIC vs PRIVATE",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 55.5,
+     "y": 640,
+     "items": [
+      {
+       "text": "AVERAGES HIDE A LOT:",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "DIFFERENT JOBS",
+       "color": "yellow",
+       "size": 90
+      },
+      {
+       "text": "NOT LIKE-FOR-LIKE",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    },
+    {
+     "at": 59.3,
+     "y": 640,
+     "items": [
+      {
+       "text": "PUBLIC OR PRIVATE:",
+       "color": "grey",
+       "size": 60
+      },
+      {
+       "text": "WHICH ARE YOU?",
+       "color": "yellow",
+       "size": 110
+      },
+      {
+       "text": "AND WHICH PAYS BETTER?",
+       "color": "white",
+       "size": 70
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

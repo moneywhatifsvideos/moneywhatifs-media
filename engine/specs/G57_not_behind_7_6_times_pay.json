@@ -1,0 +1,516 @@
+{
+ "slug": "TheMoneyWhatIfs_G57_not_behind_7_6_times_pay",
+ "title": "You're Not Behind. A Home Costs 7.6 Years of Pay 🏠",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "ONS Housing affordability in England and Wales: 2025 (26 Mar 2026): median home £300,000, median full-time earnings £39,300, ratio 7.6 (Wales 6.0). Deposit and saving figures are illustrations.",
+ "thumbnail": {
+  "scene": 1,
+  "lines": [
+   {
+    "text": "YOU'RE NOT BEHIND",
+    "size": 100
+   },
+   {
+    "text": "7.6x TYPICAL PAY",
+    "c": "gold",
+    "size": 120
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "If you're renting and you feel behind, look at this number. Seven point six."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "FEEL BEHIND?",
+     "x": 540,
+     "y": 380,
+     "size": 100,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 600,
+     "size": 170,
+     "at": 0,
+     "prefix": "",
+     "suffix": "x",
+     "dec": 1,
+     "maxw": 900,
+     "from": 7.6,
+     "to": 7.6,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "house price vs pay",
+     "x": 540,
+     "y": 760,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "house",
+     "x": 540,
+     "y": 1000,
+     "s": 2.2,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In England, the typical home costs three hundred thousand pounds. The typical full-time worker earns thirty-nine thousand, three hundred."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ons · england, 2025",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 460,
+     "size": 120,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 300000,
+     "dur": 1.4,
+     "c": "white",
+     "label": "typical home"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 760,
+     "size": 120,
+     "at": [
+      0,
+      3.8
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 39300,
+     "dur": 1.2,
+     "c": "gold",
+     "label": "typical pay"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.8,
+     "pose": "stand",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's seven point six years of pay. Before tax. Without spending a single penny. Before rent, bills or food."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 1,
+     "cols": 8,
+     "fill": [
+      [
+       0.3,
+       8,
+       3.0
+      ]
+     ],
+     "y": 700,
+     "cell": 110,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "years of gross pay"
+    },
+    {
+     "k": "pill",
+     "text": "before tax, spending nothing",
+     "x": 540,
+     "y": 1000,
+     "at": [
+      0,
+      2.6
+     ],
+     "inv": false,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Even a ten percent deposit is thirty thousand pounds. That's three quarters of a year's pay."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "10% deposit",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 160,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 30000,
+     "dur": 1.4,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "76% of a year's pay",
+     "x": 540,
+     "y": 700,
+     "at": [
+      0,
+      2.6
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 820,
+     "y": 1220,
+     "s": 0.85,
+     "pose": "shrug",
+     "at": 0
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.2
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Save five hundred pounds every single month, and that deposit takes five years. Five years of saying no, while paying rent."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "saved a year",
+       "value": 6000,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "deposit",
+       "value": 30000,
+       "at": [
+        0,
+        2.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "£500 a month",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "So if you're thirty and still renting, that's not a character flaw. That's maths."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "NOT A FLAW.",
+     "x": 540,
+     "y": 460,
+     "size": 110,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "MATHS.",
+     "x": 540,
+     "y": 620,
+     "size": 140,
+     "at": [
+      0,
+      1.6
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "up",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? Where you live changes the maths. In Wales the ratio is six. Some areas are far cheaper than the average, and some far dearer."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "house",
+       "label": "england 7.6x",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "house",
+       "label": "wales 6.0x",
+       "at": [
+        0,
+        2.4
+       ],
+       "lit": true
+      },
+      {
+       "icon": "question",
+       "label": "your area?",
+       "at": [
+        0,
+        4.0
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "crowd",
+     "n": 5,
+     "x0": 160,
+     "x1": 920,
+     "y": 1200,
+     "s": 0.65,
+     "hero": 2,
+     "at": 0
+    }
+   ],
+   "twist": true
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Comparing yourself to someone who bought when homes cost a smaller share of pay is like racing someone who started halfway."
+   ],
+   "els": [
+    {
+     "k": "stairs",
+     "n": 9,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "text",
+     "text": "DIFFERENT STARTING LINE",
+     "x": 540,
+     "y": 400,
+     "size": 70,
+     "at": 0,
+     "c": "gold"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Behind on the maths is not behind in life."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "BEHIND ON THE MATHS",
+     "x": 540,
+     "y": 520,
+     "size": 80,
+     "at": 0
+    },
+    {
+     "k": "text",
+     "text": "IS NOT",
+     "x": 540,
+     "y": 640,
+     "size": 90,
+     "at": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "k": "text",
+     "text": "BEHIND IN LIFE",
+     "x": 540,
+     "y": 760,
+     "size": 100,
+     "at": [
+      0,
+      1.8
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 900,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "How old were you when you bought your first home? Or are you still saving?"
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "still saving or bought?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

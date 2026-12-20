@@ -1,0 +1,540 @@
+{
+ "slug": "TheMoneyWhatIfs_G48_save_20_not_9",
+ "title": "What If You Saved 20% Instead of the UK's 8.8%? 💷",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "ONS household saving ratio 8.8% (Apr-Jun 2026, released 30 Sep 2026); it includes pension saving and is applied to take-home pay as an illustration. Illustration: £2,000 a month take-home, 4% a year growth, monthly. Not financial advice.",
+ "thumbnail": {
+  "scene": 5,
+  "lines": [
+   {
+    "text": "SAME PAY. 30 YEARS.",
+    "size": 92
+   },
+   {
+    "text": "£155,000 APART",
+    "c": "gold",
+    "size": 110
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Two twins. Same pay. One saves like the average Brit, one saves twenty percent. Thirty years later they're one hundred and fifty-five thousand pounds apart."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "SAME PAY",
+     "x": 540,
+     "y": 360,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 540,
+     "size": 140,
+     "at": 0,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 155467,
+     "to": 155467,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "apart after 30 years",
+     "x": 540,
+     "y": 700,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 340,
+     "y": 1150,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    },
+    {
+     "k": "fig",
+     "x": 740,
+     "y": 1150,
+     "s": 0.9,
+     "pose": "stand",
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "line",
+     "y": 1170,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     340,
+     60
+    ],
+    [
+     740,
+     60
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "According to the O N S, households save about eight pounds eighty of every hundred pounds of income, including pensions."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "ons · household saving ratio, 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "%",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 8.8,
+     "dur": 1.4
+    },
+    {
+     "k": "grid",
+     "rows": 10,
+     "cols": 10,
+     "fill": [
+      [
+       0.8,
+       9,
+       2.5
+      ]
+     ],
+     "y": 900,
+     "cell": 44,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "about 9 in every 100"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Say both twins take home two thousand pounds a month. Twin one saves one hundred and seventy-six pounds."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "£2,000 A MONTH",
+       "size": 64,
+       "c": "gold"
+      },
+      {
+       "text": "TAKE-HOME PAY",
+       "size": 50
+      }
+     ],
+     "y": 460,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 780,
+     "size": 130,
+     "at": [
+      0,
+      3.0
+     ],
+     "prefix": "£",
+     "suffix": "/mo",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 176,
+     "dur": 1.4
+    },
+    {
+     "k": "fig",
+     "x": 340,
+     "y": 1180,
+     "s": 0.8,
+     "pose": "stand",
+     "at": 0,
+     "c": "white"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Twin two saves twenty percent. Four hundred pounds. That's two hundred and twenty-four pounds more a month."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "twin one",
+       "value": 176,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "twin two",
+       "value": 400,
+       "at": [
+        0,
+        2.2
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "gold"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "saved each month",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "After ten years, growing at four percent, twin one has twenty-five thousand, nine hundred. Twin two has fifty-eight thousand, nine hundred."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "after 10 years · 4% a year",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 110,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 25916,
+     "dur": 1.4,
+     "c": "white",
+     "label": "twin one"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 780,
+     "size": 130,
+     "at": [
+      0,
+      4.0
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 58900,
+     "dur": 1.4,
+     "c": "gold",
+     "label": "twin two"
+    },
+    {
+     "k": "coins",
+     "at": 4.4,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 900,
+     "y1": 1180
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "After thirty years? One hundred and twenty-two thousand, against two hundred and seventy-seven thousand, six hundred."
+   ],
+   "els": [
+    {
+     "k": "curve",
+     "ys": [
+      0,
+      10,
+      21,
+      32,
+      45,
+      59,
+      74,
+      90,
+      107,
+      126,
+      147,
+      169,
+      193,
+      219,
+      247,
+      278
+     ],
+     "at": 0.3,
+     "dur": 3.5,
+     "box": [
+      130,
+      560,
+      950,
+      1160
+     ],
+     "head": false,
+     "fill": true,
+     "xlabels": [
+      [
+       0,
+       "0"
+      ],
+      [
+       0.333,
+       "10y"
+      ],
+      [
+       0.667,
+       "20y"
+      ],
+      [
+       1,
+       "30y"
+      ]
+     ],
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "about £277,600 after 30 years",
+     "x": 540,
+     "y": 1250,
+     "at": [
+      0,
+      3.6
+     ],
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "caps",
+     "text": "twin two's pot",
+     "x": 540,
+     "y": 430,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? The gap isn't just the extra saving. Twin two paid in eighty thousand, six hundred more, and growth did the rest."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "pound",
+       "label": "paid in more",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "chart",
+       "label": "growth on top",
+       "at": [
+        0,
+        3.0
+       ],
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "30 years",
+       "at": [
+        0,
+        4.2
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 0.95,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Twenty percent can feel impossible. But two hundred and twenty-four pounds a month is about seven pounds a day. Start smaller and climb."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "£7 A DAY",
+     "x": 540,
+     "y": 380,
+     "size": 110,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "stairs",
+     "n": 8,
+     "x0": 120,
+     "y0": 1290,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 0.4,
+      "dur": 4.0
+     },
+     "s": 0.6
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 860,
+     "y": 560,
+     "s": 1.4,
+     "pop": true,
+     "at": 1.6,
+     "c": "green"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Roughly what share of your pay do you save? Under ten percent counts. No judgement."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how much do you save?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}

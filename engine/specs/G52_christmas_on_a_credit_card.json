@@ -1,0 +1,489 @@
+{
+ "slug": "TheMoneyWhatIfs_G52_christmas_on_a_credit_card",
+ "title": "What If You Put Christmas on a 36% Credit Card? 🎄💳",
+ "style": "glow",
+ "voice": "af_heart",
+ "speed": 0.92,
+ "footnote": "Spend: PwC, £428 per adult (Dec 2026). Average purchase APR 36.0% and balance transfer fee 2.48%: Moneyfacts, June 2026. Illustration: £25 a month at the monthly rate equivalent to 36.0% APR; no fees or new spending. Card terms vary. Not financial advice.",
+ "thumbnail": {
+  "scene": 4,
+  "lines": [
+   {
+    "text": "CHRISTMAS ON A CARD",
+    "size": 94
+   },
+   {
+    "text": "23 MONTHS TO CLEAR",
+    "c": "gold",
+    "size": 100
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "type": "glow",
+   "lines": [
+    "Put Christmas on a credit card, pay twenty-five pounds a month, and you'll still be paying for it next Christmas."
+   ],
+   "els": [
+    {
+     "k": "text",
+     "text": "£428 ON A CARD",
+     "x": 540,
+     "y": 360,
+     "size": 90,
+     "at": 0
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 560,
+     "size": 130,
+     "at": 0,
+     "prefix": "",
+     "suffix": " MONTHS",
+     "dec": 0,
+     "maxw": 900,
+     "from": 23,
+     "to": 23,
+     "dur": 0,
+     "c": "gold"
+    },
+    {
+     "k": "pill",
+     "text": "to pay it off at £25 a month",
+     "x": 540,
+     "y": 720,
+     "at": 0,
+     "inv": false,
+     "size": 26
+    },
+    {
+     "k": "icon",
+     "kind": "card",
+     "x": 540,
+     "y": 960,
+     "s": 2.4,
+     "pop": true,
+     "at": 0
+    },
+    {
+     "k": "line",
+     "y": 1180,
+     "at": 0
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "PwC expects the average adult to spend four hundred and twenty-eight pounds on Christmas this year."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "pwc · december 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 428,
+     "dur": 1.4
+    },
+    {
+     "k": "icon",
+     "kind": "bag",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": 1.0,
+     "c": "gold"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "stand",
+     "at": 0,
+     "c": "mid"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The average credit card purchase rate was thirty-six percent A P R in June, according to Moneyfacts."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "moneyfacts · june 2026",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 150,
+     "at": 0.3,
+     "prefix": "",
+     "suffix": "% APR",
+     "dec": 1,
+     "maxw": 900,
+     "from": 0,
+     "to": 36.0,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "cards",
+     "y": 820,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "card",
+       "label": "average card",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "chart",
+       "label": "20-year high",
+       "at": [
+        0,
+        3.2
+       ],
+       "lit": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "In the first month alone, that's eleven pounds of interest. Almost half your twenty-five pound payment."
+   ],
+   "els": [
+    {
+     "k": "bars",
+     "items": [
+      {
+       "label": "payment",
+       "value": 25,
+       "at": 0.3,
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "white"
+      },
+      {
+       "label": "interest",
+       "value": 11.11,
+       "at": [
+        0,
+        2.4
+       ],
+       "dur": 1.4,
+       "prefix": "£",
+       "suffix": "",
+       "dec": 0,
+       "c": "red"
+      }
+     ],
+     "y": 1150,
+     "h": 560,
+     "w": 230,
+     "gap": 120,
+     "at": 0
+    },
+    {
+     "k": "caps",
+     "text": "month one",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    }
+   ],
+   "spots": [
+    [
+     330,
+     50
+    ],
+    [
+     750,
+     50
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Keep paying twenty-five pounds, and it takes twenty-three months. You'd pay back five hundred and seventy-three pounds in total."
+   ],
+   "els": [
+    {
+     "k": "grid",
+     "rows": 3,
+     "cols": 8,
+     "fill": [
+      [
+       0.3,
+       23,
+       3.5
+      ]
+     ],
+     "y": 720,
+     "cell": 96,
+     "mark": "check",
+     "at": 0,
+     "solid": false,
+     "mc": "gold",
+     "label": "23 monthly payments"
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 1150,
+     "size": 110,
+     "at": [
+      0,
+      4.0
+     ],
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 573,
+     "dur": 1.4,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "That's one hundred and forty-five pounds of interest. Your four hundred and twenty-eight pound Christmas really cost five hundred and seventy-three."
+   ],
+   "els": [
+    {
+     "k": "caps",
+     "text": "interest paid",
+     "x": 540,
+     "y": 330,
+     "at": 0,
+     "size": 26
+    },
+    {
+     "k": "counter",
+     "x": 540,
+     "y": 480,
+     "size": 170,
+     "at": 0.3,
+     "prefix": "£",
+     "suffix": "",
+     "dec": 0,
+     "maxw": 900,
+     "from": 0,
+     "to": 145,
+     "dur": 1.4,
+     "c": "red"
+    },
+    {
+     "k": "coins",
+     "at": 0.9,
+     "n": 14,
+     "dur": 2.4,
+     "y0": 760,
+     "y1": 1180
+    }
+   ],
+   "dings": [
+    [
+     0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "The twist? A zero percent balance transfer card with a two point four eight percent fee would cost about ten pounds sixty. If the zero percent lasts at least eighteen months."
+   ],
+   "els": [
+    {
+     "k": "box",
+     "lines": [
+      {
+       "text": "0% BALANCE TRANSFER",
+       "size": 62,
+       "c": "gold"
+      },
+      {
+       "text": "FEE ABOUT £10.61",
+       "size": 56
+      }
+     ],
+     "y": 480,
+     "w": 860,
+     "h": 240,
+     "at": 0
+    },
+    {
+     "k": "icon",
+     "kind": "check",
+     "x": 540,
+     "y": 820,
+     "s": 2.0,
+     "pop": true,
+     "at": [
+      0,
+      3.0
+     ],
+     "c": "green"
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1230,
+     "s": 1.0,
+     "pose": "point",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "twist": true,
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "You'd need a good credit score, and you'd have to clear it before the deal ends. But compare that with one hundred and forty-five pounds."
+   ],
+   "els": [
+    {
+     "k": "cards",
+     "y": 640,
+     "w": 240,
+     "gap": 30,
+     "at": 0,
+     "items": [
+      {
+       "icon": "check",
+       "label": "credit check",
+       "at": 0.3,
+       "lit": true
+      },
+      {
+       "icon": "clock",
+       "label": "deal length",
+       "at": [
+        0,
+        2.0
+       ],
+       "lit": true
+      },
+      {
+       "icon": "cross",
+       "label": "no new spending",
+       "at": [
+        0,
+        3.6
+       ],
+       "lit": true
+      }
+     ]
+    },
+    {
+     "k": "stairs",
+     "n": 6,
+     "x0": 120,
+     "y0": 1300,
+     "w": 92,
+     "h": 72,
+     "at": 0,
+     "climb": {
+      "at": 1.0,
+      "dur": 3.0
+     },
+     "s": 0.6
+    }
+   ]
+  },
+  {
+   "type": "glow",
+   "lines": [
+    "Did Christmas go on a card this year? How long will it take you to clear? No judgement."
+   ],
+   "els": [
+    {
+     "k": "icon",
+     "kind": "question",
+     "x": 540,
+     "y": 600,
+     "s": 2.6,
+     "pop": true,
+     "at": 0,
+     "c": "gold"
+    },
+    {
+     "k": "caps",
+     "text": "how long to clear it?",
+     "x": 540,
+     "y": 860,
+     "at": 0.6,
+     "size": 26
+    },
+    {
+     "k": "fig",
+     "x": 540,
+     "y": 1220,
+     "s": 1.0,
+     "pose": "shrug",
+     "at": 0,
+     "ring": true
+    }
+   ],
+   "spots": [
+    [
+     540,
+     80
+    ]
+   ],
+   "footnote": true
+  }
+ ]
+}
